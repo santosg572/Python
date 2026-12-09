@@ -7,6 +7,10 @@ import statsmodels.stats.anova
 
 #print(dir(tk))
 
-print(help(tk.Label))
+#print(help(tk.Label))
+
+help('modules')
+
+
 
 

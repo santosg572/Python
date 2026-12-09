@@ -29,4 +29,5 @@ Contenido
    help/index2.rst
    Python_Tkinter/index2
    Las_curvas_mas_bellas/doc01
+   help/modules.rst
 
