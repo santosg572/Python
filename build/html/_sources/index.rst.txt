@@ -30,4 +30,6 @@ Contenido
    Python_Tkinter/index2
    Las_curvas_mas_bellas/doc01
    help/modules.rst
+   Python_turtle/turtle.rst 
+   Python_Pandas/pandas.rst
 
