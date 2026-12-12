@@ -15,8 +15,8 @@
       <script src="../_static/jquery.js?v=5d32c60e"></script>
       <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="../_static/documentation_options.js?v=2709fde1"></script>
-      <script src="../_static/doctools.js?v=9a2dae69"></script>
-      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" /> 
@@ -54,6 +54,10 @@
 <li class="toctree-l1"><a class="reference internal" href="../ejercicio_calculo_de_probabilidades.html">Cálculo de Probabilidades</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../help/index2.html">HELP</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../Python_Tkinter/index2.html">Tkinter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../help/modules.html">Please wait a moment while I gather a list of all available modules…</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Python_turtle/turtle.html">Help on module turtle:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Python_Pandas/pandas.html">Help on package pandas:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../help/lista_modulos_base.html">lista_modulos_base</a></li>
 </ul>
 
         </div>
@@ -98,9 +102,9 @@
 
 <span class="n">t_stat</span><span class="p">,</span> <span class="n">p_val</span> <span class="o">=</span> <span class="n">stats</span><span class="o">.</span><span class="n">ttest_rel</span><span class="p">(</span><span class="n">antes</span><span class="p">,</span> <span class="n">despues</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Estadístico t: </span><span class="si">{</span><span class="n">t_stat</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Valor p: </span><span class="si">{</span><span class="n">p_val</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Diferencia media (después - antes): </span><span class="si">{</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">despues</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">antes</span><span class="p">)</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Estadístico t: </span><span class="si">{</span><span class="n">t_stat</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Valor p: </span><span class="si">{</span><span class="n">p_val</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Diferencia media (después - antes): </span><span class="si">{</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">despues</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">antes</span><span class="p">)</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 <ul class="simple">
@@ -114,28 +118,28 @@ los datos en formato largo (una fila por observación).</p>
 <span class="kn">from</span><span class="w"> </span><span class="nn">statsmodels.stats.anova</span><span class="w"> </span><span class="kn">import</span> <span class="n">AnovaRM</span>
 
 <span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
- <span class="s2">&quot;sujeto&quot;</span><span class="p">:</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">5</span><span class="p">],</span>
- <span class="s2">&quot;tiempo&quot;</span><span class="p">:</span> <span class="p">[</span>
-     <span class="s2">&quot;t1&quot;</span><span class="p">,</span>
-     <span class="s2">&quot;t2&quot;</span><span class="p">,</span>
-     <span class="s2">&quot;t3&quot;</span><span class="p">,</span>
-     <span class="s2">&quot;t1&quot;</span><span class="p">,</span>
-     <span class="s2">&quot;t2&quot;</span><span class="p">,</span>
-     <span class="s2">&quot;t3&quot;</span><span class="p">,</span>
-     <span class="s2">&quot;t1&quot;</span><span class="p">,</span>
-     <span class="s2">&quot;t2&quot;</span><span class="p">,</span>
-     <span class="s2">&quot;t3&quot;</span><span class="p">,</span>
-     <span class="s2">&quot;t1&quot;</span><span class="p">,</span>
-     <span class="s2">&quot;t2&quot;</span><span class="p">,</span>
-     <span class="s2">&quot;t3&quot;</span><span class="p">,</span>
-     <span class="s2">&quot;t1&quot;</span><span class="p">,</span>
-     <span class="s2">&quot;t2&quot;</span><span class="p">,</span>
-     <span class="s2">&quot;t3&quot;</span><span class="p">,</span>
+ <span class="s2">"sujeto"</span><span class="p">:</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">5</span><span class="p">],</span>
+ <span class="s2">"tiempo"</span><span class="p">:</span> <span class="p">[</span>
+     <span class="s2">"t1"</span><span class="p">,</span>
+     <span class="s2">"t2"</span><span class="p">,</span>
+     <span class="s2">"t3"</span><span class="p">,</span>
+     <span class="s2">"t1"</span><span class="p">,</span>
+     <span class="s2">"t2"</span><span class="p">,</span>
+     <span class="s2">"t3"</span><span class="p">,</span>
+     <span class="s2">"t1"</span><span class="p">,</span>
+     <span class="s2">"t2"</span><span class="p">,</span>
+     <span class="s2">"t3"</span><span class="p">,</span>
+     <span class="s2">"t1"</span><span class="p">,</span>
+     <span class="s2">"t2"</span><span class="p">,</span>
+     <span class="s2">"t3"</span><span class="p">,</span>
+     <span class="s2">"t1"</span><span class="p">,</span>
+     <span class="s2">"t2"</span><span class="p">,</span>
+     <span class="s2">"t3"</span><span class="p">,</span>
  <span class="p">],</span>
- <span class="s2">&quot;puntaje&quot;</span><span class="p">:</span> <span class="p">[</span><span class="mi">60</span><span class="p">,</span> <span class="mi">65</span><span class="p">,</span> <span class="mi">70</span><span class="p">,</span> <span class="mi">55</span><span class="p">,</span> <span class="mi">58</span><span class="p">,</span> <span class="mi">64</span><span class="p">,</span> <span class="mi">72</span><span class="p">,</span> <span class="mi">74</span><span class="p">,</span> <span class="mi">75</span><span class="p">,</span> <span class="mi">50</span><span class="p">,</span> <span class="mi">56</span><span class="p">,</span> <span class="mi">61</span><span class="p">,</span> <span class="mi">68</span><span class="p">,</span> <span class="mi">70</span><span class="p">,</span> <span class="mi">73</span><span class="p">],</span>
+ <span class="s2">"puntaje"</span><span class="p">:</span> <span class="p">[</span><span class="mi">60</span><span class="p">,</span> <span class="mi">65</span><span class="p">,</span> <span class="mi">70</span><span class="p">,</span> <span class="mi">55</span><span class="p">,</span> <span class="mi">58</span><span class="p">,</span> <span class="mi">64</span><span class="p">,</span> <span class="mi">72</span><span class="p">,</span> <span class="mi">74</span><span class="p">,</span> <span class="mi">75</span><span class="p">,</span> <span class="mi">50</span><span class="p">,</span> <span class="mi">56</span><span class="p">,</span> <span class="mi">61</span><span class="p">,</span> <span class="mi">68</span><span class="p">,</span> <span class="mi">70</span><span class="p">,</span> <span class="mi">73</span><span class="p">],</span>
 <span class="p">})</span>
 
-<span class="n">modelo</span> <span class="o">=</span> <span class="n">AnovaRM</span><span class="p">(</span><span class="n">data</span><span class="o">=</span><span class="n">df</span><span class="p">,</span> <span class="n">depvar</span><span class="o">=</span><span class="s2">&quot;puntaje&quot;</span><span class="p">,</span> <span class="n">subject</span><span class="o">=</span><span class="s2">&quot;sujeto&quot;</span><span class="p">,</span> <span class="n">within</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;tiempo&quot;</span><span class="p">])</span>
+<span class="n">modelo</span> <span class="o">=</span> <span class="n">AnovaRM</span><span class="p">(</span><span class="n">data</span><span class="o">=</span><span class="n">df</span><span class="p">,</span> <span class="n">depvar</span><span class="o">=</span><span class="s2">"puntaje"</span><span class="p">,</span> <span class="n">subject</span><span class="o">=</span><span class="s2">"sujeto"</span><span class="p">,</span> <span class="n">within</span><span class="o">=</span><span class="p">[</span><span class="s2">"tiempo"</span><span class="p">])</span>
 <span class="n">resultados</span> <span class="o">=</span> <span class="n">modelo</span><span class="o">.</span><span class="n">fit</span><span class="p">()</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">resultados</span><span class="p">)</span>
 </pre></div>

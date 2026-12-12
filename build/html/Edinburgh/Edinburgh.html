@@ -15,8 +15,8 @@
       <script src="../_static/jquery.js?v=5d32c60e"></script>
       <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="../_static/documentation_options.js?v=2709fde1"></script>
-      <script src="../_static/doctools.js?v=9a2dae69"></script>
-      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" /> 
@@ -54,6 +54,10 @@
 <li class="toctree-l1"><a class="reference internal" href="../ejercicio_calculo_de_probabilidades.html">Cálculo de Probabilidades</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../help/index2.html">HELP</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../Python_Tkinter/index2.html">Tkinter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../help/modules.html">Please wait a moment while I gather a list of all available modules…</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Python_turtle/turtle.html">Help on module turtle:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Python_Pandas/pandas.html">Help on package pandas:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../help/lista_modulos_base.html">lista_modulos_base</a></li>
 </ul>
 
         </div>
@@ -88,31 +92,31 @@
 
 <span class="k">def</span><span class="w"> </span><span class="nf">boton</span><span class="p">(</span><span class="n">bb</span><span class="o">=</span><span class="mi">0</span><span class="p">):</span>
   <span class="k">global</span> <span class="n">k</span>
-  <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;hola&#39;</span><span class="p">)</span>
+  <span class="nb">print</span><span class="p">(</span><span class="s1">'hola'</span><span class="p">)</span>
   <span class="nb">print</span><span class="p">(</span><span class="n">bb</span><span class="p">)</span>
   <span class="n">k</span> <span class="o">=</span> <span class="n">k</span><span class="o">+</span><span class="mi">1</span>
   <span class="n">label</span><span class="o">.</span><span class="n">config</span><span class="p">(</span><span class="n">text</span><span class="o">=</span><span class="n">tt</span><span class="p">[</span><span class="n">k</span><span class="p">])</span>
 
-<span class="n">tt</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;1. Escribir&#39;</span><span class="p">,</span> <span class="s1">&#39;2. Dibujar&#39;</span><span class="p">,</span> <span class="s1">&#39;3. Lanzar un objeto&#39;</span><span class="p">,</span> <span class="s1">&#39;4. Cepillarse los dientes&#39;</span>
-     <span class="s1">&#39;5. Usar un cuchillo (sin tenedor)&#39;</span><span class="p">,</span> <span class="s1">&#39;6. Cortar con tijeras&#39;</span><span class="p">,</span> <span class="s1">&#39;7. Usar una cuchara&#39;</span>
-     <span class="s1">&#39;8. Barrer (con una escoba)&#39;</span><span class="p">,</span> <span class="s1">&#39;9. Encender una cerilla (fósforo)&#39;</span>
-     <span class="s1">&#39;10. Abrir la tapa de una caja&#39;</span><span class="p">]</span>
+<span class="n">tt</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'1. Escribir'</span><span class="p">,</span> <span class="s1">'2. Dibujar'</span><span class="p">,</span> <span class="s1">'3. Lanzar un objeto'</span><span class="p">,</span> <span class="s1">'4. Cepillarse los dientes'</span>
+     <span class="s1">'5. Usar un cuchillo (sin tenedor)'</span><span class="p">,</span> <span class="s1">'6. Cortar con tijeras'</span><span class="p">,</span> <span class="s1">'7. Usar una cuchara'</span>
+     <span class="s1">'8. Barrer (con una escoba)'</span><span class="p">,</span> <span class="s1">'9. Encender una cerilla (fósforo)'</span>
+     <span class="s1">'10. Abrir la tapa de una caja'</span><span class="p">]</span>
 
 <span class="n">win</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Tk</span><span class="p">()</span>
 
-<span class="n">labelt</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">win</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s1">&#39;Cual mano utiliazas para hacer la siguiente actividad [izquierda, derecha o cualquiera de las dos&#39;</span> <span class="p">)</span>
+<span class="n">labelt</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">win</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s1">'Cual mano utiliazas para hacer la siguiente actividad [izquierda, derecha o cualquiera de las dos'</span> <span class="p">)</span>
 <span class="n">labelt</span><span class="o">.</span><span class="n">pack</span><span class="p">()</span>
 
 <span class="n">label</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">win</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="n">tt</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
 <span class="n">label</span><span class="o">.</span><span class="n">pack</span><span class="p">()</span>
 
-<span class="n">b1</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Button</span><span class="p">(</span><span class="n">win</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s1">&#39;IZQUIERDA&#39;</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="k">lambda</span><span class="p">:</span> <span class="n">boton</span><span class="p">(</span><span class="s1">&#39;0&#39;</span><span class="p">))</span>
+<span class="n">b1</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Button</span><span class="p">(</span><span class="n">win</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s1">'IZQUIERDA'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="k">lambda</span><span class="p">:</span> <span class="n">boton</span><span class="p">(</span><span class="s1">'0'</span><span class="p">))</span>
 <span class="n">b1</span><span class="o">.</span><span class="n">pack</span><span class="p">()</span>
 
-<span class="n">b2</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Button</span><span class="p">(</span><span class="n">win</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s1">&#39;DERECHA&#39;</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="k">lambda</span><span class="p">:</span> <span class="n">boton</span><span class="p">(</span><span class="s1">&#39;1&#39;</span><span class="p">))</span>
+<span class="n">b2</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Button</span><span class="p">(</span><span class="n">win</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s1">'DERECHA'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="k">lambda</span><span class="p">:</span> <span class="n">boton</span><span class="p">(</span><span class="s1">'1'</span><span class="p">))</span>
 <span class="n">b2</span><span class="o">.</span><span class="n">pack</span><span class="p">()</span>
 
-<span class="n">b3</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Button</span><span class="p">(</span><span class="n">win</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s1">&#39;AMBAS&#39;</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="k">lambda</span><span class="p">:</span> <span class="n">boton</span><span class="p">(</span><span class="s1">&#39;2&#39;</span><span class="p">))</span>
+<span class="n">b3</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Button</span><span class="p">(</span><span class="n">win</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s1">'AMBAS'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="k">lambda</span><span class="p">:</span> <span class="n">boton</span><span class="p">(</span><span class="s1">'2'</span><span class="p">))</span>
 <span class="n">b3</span><span class="o">.</span><span class="n">pack</span><span class="p">()</span>
 
 <span class="n">win</span><span class="o">.</span><span class="n">mainloop</span><span class="p">()</span>

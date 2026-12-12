@@ -15,8 +15,8 @@
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
       <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="../../_static/documentation_options.js?v=2709fde1"></script>
-      <script src="../../_static/doctools.js?v=9a2dae69"></script>
-      <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" /> 
@@ -54,6 +54,10 @@
 <li class="toctree-l1"><a class="reference internal" href="../../ejercicio_calculo_de_probabilidades.html">Cálculo de Probabilidades</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../help/index2.html">HELP</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../Python_Tkinter/index2.html">Tkinter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../help/modules.html">Please wait a moment while I gather a list of all available modules…</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../Python_turtle/turtle.html">Help on module turtle:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../pandas.html">Help on package pandas:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../help/lista_modulos_base.html">lista_modulos_base</a></li>
 </ul>
 
         </div>
@@ -108,26 +112,26 @@ DataFrame) and that returns valid output for indexing (one of the above)</p></li
 </ul>
 <p><strong>Getting values</strong></p>
 </div></blockquote>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">([[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span> <span class="p">[</span><span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">],</span> <span class="p">[</span><span class="mi">7</span><span class="p">,</span> <span class="mi">8</span><span class="p">]],</span> <span class="n">index</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;cobra&#39;</span><span class="p">,</span> <span class="s1">&#39;viper&#39;</span><span class="p">,</span> <span class="s1">&#39;sidewinder&#39;</span><span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;max_speed&#39;</span><span class="p">,</span> <span class="s1">&#39;shield&#39;</span><span class="p">])</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">([[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span> <span class="p">[</span><span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">],</span> <span class="p">[</span><span class="mi">7</span><span class="p">,</span> <span class="mi">8</span><span class="p">]],</span> <span class="n">index</span><span class="o">=</span><span class="p">[</span><span class="s1">'cobra'</span><span class="p">,</span> <span class="s1">'viper'</span><span class="p">,</span> <span class="s1">'sidewinder'</span><span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">'max_speed'</span><span class="p">,</span> <span class="s1">'shield'</span><span class="p">])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">df</span>
 </pre></div>
 </div>
 <p>Single label. Note this returns the row as a Series.</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">&#39;viper&#39;</span><span class="p">]</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">'viper'</span><span class="p">]</span>
 </pre></div>
 </div>
 <p>List of labels. Note using <code class="docutils literal notranslate"><span class="pre">[[]]</span></code> returns a DataFrame.</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[[</span><span class="s1">&#39;viper&#39;</span><span class="p">,</span> <span class="s1">&#39;sidewinder&#39;</span><span class="p">]]</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[[</span><span class="s1">'viper'</span><span class="p">,</span> <span class="s1">'sidewinder'</span><span class="p">]]</span>
 </pre></div>
 </div>
 <p>Single label for row and column</p>
 <blockquote>
-<div><div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">&#39;cobra&#39;</span><span class="p">,</span> <span class="s1">&#39;shield&#39;</span><span class="p">]</span>
+<div><div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">'cobra'</span><span class="p">,</span> <span class="s1">'shield'</span><span class="p">]</span>
 </pre></div>
 </div>
 <p>Slice with labels for row and single label for column. As mentioned
 above, note that both the start and stop of the slice are included.</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">&#39;cobra&#39;</span><span class="p">:</span><span class="s1">&#39;viper&#39;</span><span class="p">,</span> <span class="s1">&#39;max_speed&#39;</span><span class="p">]</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">'cobra'</span><span class="p">:</span><span class="s1">'viper'</span><span class="p">,</span> <span class="s1">'max_speed'</span><span class="p">]</span>
 </pre></div>
 </div>
 <p>Boolean list with the same length as the row axis</p>
@@ -135,27 +139,27 @@ above, note that both the start and stop of the slice are included.</p>
 </pre></div>
 </div>
 <p>Alignable boolean Series:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">([</span><span class="kc">False</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="kc">False</span><span class="p">],</span> <span class="n">index</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;viper&#39;</span><span class="p">,</span> <span class="s1">&#39;sidewinder&#39;</span><span class="p">,</span> <span class="s1">&#39;cobra&#39;</span><span class="p">])]</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">([</span><span class="kc">False</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="kc">False</span><span class="p">],</span> <span class="n">index</span><span class="o">=</span><span class="p">[</span><span class="s1">'viper'</span><span class="p">,</span> <span class="s1">'sidewinder'</span><span class="p">,</span> <span class="s1">'cobra'</span><span class="p">])]</span>
 </pre></div>
 </div>
 <p>Index (same behavior as <code class="docutils literal notranslate"><span class="pre">df.reindex</span></code>)</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">pd</span><span class="o">.</span><span class="n">Index</span><span class="p">([</span><span class="s2">&quot;cobra&quot;</span><span class="p">,</span> <span class="s2">&quot;viper&quot;</span><span class="p">],</span> <span class="n">name</span><span class="o">=</span><span class="s2">&quot;foo&quot;</span><span class="p">)]</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">pd</span><span class="o">.</span><span class="n">Index</span><span class="p">([</span><span class="s2">"cobra"</span><span class="p">,</span> <span class="s2">"viper"</span><span class="p">],</span> <span class="n">name</span><span class="o">=</span><span class="s2">"foo"</span><span class="p">)]</span>
 </pre></div>
 </div>
 <p>Conditional that returns a boolean Series</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;shield&#39;</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">6</span><span class="p">]</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s1">'shield'</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">6</span><span class="p">]</span>
 </pre></div>
 </div>
 <p>Conditional that returns a boolean Series with column labels specified</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;shield&#39;</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">6</span><span class="p">,</span> <span class="p">[</span><span class="s1">&#39;max_speed&#39;</span><span class="p">]]</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s1">'shield'</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">6</span><span class="p">,</span> <span class="p">[</span><span class="s1">'max_speed'</span><span class="p">]]</span>
 </pre></div>
 </div>
 <p>Multiple conditional using <code class="docutils literal notranslate"><span class="pre">&amp;</span></code> that returns a boolean Series</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;max_speed&#39;</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">1</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;shield&#39;</span><span class="p">]</span> <span class="o">&lt;</span> <span class="mi">8</span><span class="p">)]</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[(</span><span class="n">df</span><span class="p">[</span><span class="s1">'max_speed'</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">1</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">'shield'</span><span class="p">]</span> <span class="o">&lt;</span> <span class="mi">8</span><span class="p">)]</span>
 </pre></div>
 </div>
 <p>Multiple conditional using ``  `` that returns a boolean Series</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;max_speed&#39;</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">4</span><span class="p">)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[(</span><span class="n">df</span><span class="p">[</span><span class="s1">'max_speed'</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">4</span><span class="p">)</span>
 </pre></div>
 </div>
 <blockquote>
@@ -176,14 +180,14 @@ consider using <span class="xref std std-ref">advanced indexing</span>.</p>
 <p>See below for using <code class="docutils literal notranslate"><span class="pre">.loc[]</span></code> on MultiIndex DataFrames.</p>
 </div>
 <p>Callable that returns a boolean Series</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="k">lambda</span> <span class="n">df</span><span class="p">:</span> <span class="n">df</span><span class="p">[</span><span class="s1">&#39;shield&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="mi">8</span><span class="p">]</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="k">lambda</span> <span class="n">df</span><span class="p">:</span> <span class="n">df</span><span class="p">[</span><span class="s1">'shield'</span><span class="p">]</span> <span class="o">==</span> <span class="mi">8</span><span class="p">]</span>
 <span class="go">            max_speed  shield</span>
 <span class="go">sidewinder          7       8</span>
 </pre></div>
 </div>
 <p><strong>Setting values</strong></p>
 <p>Set value for all items matching the list of labels</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[[</span><span class="s1">&#39;viper&#39;</span><span class="p">,</span> <span class="s1">&#39;sidewinder&#39;</span><span class="p">],</span> <span class="p">[</span><span class="s1">&#39;shield&#39;</span><span class="p">]]</span> <span class="o">=</span> <span class="mi">50</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[[</span><span class="s1">'viper'</span><span class="p">,</span> <span class="s1">'sidewinder'</span><span class="p">],</span> <span class="p">[</span><span class="s1">'shield'</span><span class="p">]]</span> <span class="o">=</span> <span class="mi">50</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">df</span>
 <span class="go">            max_speed  shield</span>
 <span class="go">cobra               1       2</span>
@@ -192,7 +196,7 @@ consider using <span class="xref std std-ref">advanced indexing</span>.</p>
 </pre></div>
 </div>
 <p>Set value for an entire row</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">&#39;cobra&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="mi">10</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">'cobra'</span><span class="p">]</span> <span class="o">=</span> <span class="mi">10</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">df</span>
 <span class="go">            max_speed  shield</span>
 <span class="go">cobra              10      10</span>
@@ -201,7 +205,7 @@ consider using <span class="xref std std-ref">advanced indexing</span>.</p>
 </pre></div>
 </div>
 <p>Set value for an entire column</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[:,</span> <span class="s1">&#39;max_speed&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="mi">30</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[:,</span> <span class="s1">'max_speed'</span><span class="p">]</span> <span class="o">=</span> <span class="mi">30</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">df</span>
 <span class="go">            max_speed  shield</span>
 <span class="go">cobra              30      10</span>
@@ -210,7 +214,7 @@ consider using <span class="xref std std-ref">advanced indexing</span>.</p>
 </pre></div>
 </div>
 <p>Set value for rows matching callable condition</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;shield&#39;</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">35</span><span class="p">]</span> <span class="o">=</span> <span class="mi">0</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s1">'shield'</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">35</span><span class="p">]</span> <span class="o">=</span> <span class="mi">0</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">df</span>
 <span class="go">            max_speed  shield</span>
 <span class="go">cobra              30      10</span>
@@ -219,7 +223,7 @@ consider using <span class="xref std std-ref">advanced indexing</span>.</p>
 </pre></div>
 </div>
 <p>Add value matching location</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">&quot;viper&quot;</span><span class="p">,</span> <span class="s2">&quot;shield&quot;</span><span class="p">]</span> <span class="o">+=</span> <span class="mi">5</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"viper"</span><span class="p">,</span> <span class="s2">"shield"</span><span class="p">]</span> <span class="o">+=</span> <span class="mi">5</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">df</span>
 <span class="go">            max_speed  shield</span>
 <span class="go">cobra              30      10</span>
@@ -229,7 +233,7 @@ consider using <span class="xref std std-ref">advanced indexing</span>.</p>
 </div>
 <p>Setting using a <code class="docutils literal notranslate"><span class="pre">Series</span></code> or a <code class="docutils literal notranslate"><span class="pre">DataFrame</span></code> sets the values matching the
 index labels, not the index positions.</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">shuffled_df</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[[</span><span class="s2">&quot;viper&quot;</span><span class="p">,</span> <span class="s2">&quot;cobra&quot;</span><span class="p">,</span> <span class="s2">&quot;sidewinder&quot;</span><span class="p">]]</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">shuffled_df</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[[</span><span class="s2">"viper"</span><span class="p">,</span> <span class="s2">"cobra"</span><span class="p">,</span> <span class="s2">"sidewinder"</span><span class="p">]]</span>
 <span class="go">  &gt;&gt;&gt; df.loc[:] += shuffled_df</span>
 <span class="go">  &gt;&gt;&gt; df</span>
 <span class="go">              max_speed  shield</span>
@@ -242,7 +246,7 @@ index labels, not the index positions.</p>
 <div><p><strong>Getting values on a DataFrame with an index that has integer labels</strong></p>
 <p>Another example using integers for the index</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">([[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span> <span class="p">[</span><span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">],</span> <span class="p">[</span><span class="mi">7</span><span class="p">,</span> <span class="mi">8</span><span class="p">]],</span>
-<span class="gp">... </span>                  <span class="n">index</span><span class="o">=</span><span class="p">[</span><span class="mi">7</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">9</span><span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;max_speed&#39;</span><span class="p">,</span> <span class="s1">&#39;shield&#39;</span><span class="p">])</span>
+<span class="gp">... </span>                  <span class="n">index</span><span class="o">=</span><span class="p">[</span><span class="mi">7</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">9</span><span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">'max_speed'</span><span class="p">,</span> <span class="s1">'shield'</span><span class="p">])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">df</span>
 <span class="go">   max_speed  shield</span>
 <span class="go">7          1       2</span>
@@ -262,14 +266,14 @@ the start and stop of the slice are included.</p>
 <p><strong>Getting values with a MultiIndex</strong></p>
 <p>A number of examples using a DataFrame with a MultiIndex</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">tuples</span> <span class="o">=</span> <span class="p">[</span>
-<span class="gp">... </span>    <span class="p">(</span><span class="s1">&#39;cobra&#39;</span><span class="p">,</span> <span class="s1">&#39;mark i&#39;</span><span class="p">),</span> <span class="p">(</span><span class="s1">&#39;cobra&#39;</span><span class="p">,</span> <span class="s1">&#39;mark ii&#39;</span><span class="p">),</span>
-<span class="gp">... </span>    <span class="p">(</span><span class="s1">&#39;sidewinder&#39;</span><span class="p">,</span> <span class="s1">&#39;mark i&#39;</span><span class="p">),</span> <span class="p">(</span><span class="s1">&#39;sidewinder&#39;</span><span class="p">,</span> <span class="s1">&#39;mark ii&#39;</span><span class="p">),</span>
-<span class="gp">... </span>    <span class="p">(</span><span class="s1">&#39;viper&#39;</span><span class="p">,</span> <span class="s1">&#39;mark ii&#39;</span><span class="p">),</span> <span class="p">(</span><span class="s1">&#39;viper&#39;</span><span class="p">,</span> <span class="s1">&#39;mark iii&#39;</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="p">(</span><span class="s1">'cobra'</span><span class="p">,</span> <span class="s1">'mark i'</span><span class="p">),</span> <span class="p">(</span><span class="s1">'cobra'</span><span class="p">,</span> <span class="s1">'mark ii'</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="p">(</span><span class="s1">'sidewinder'</span><span class="p">,</span> <span class="s1">'mark i'</span><span class="p">),</span> <span class="p">(</span><span class="s1">'sidewinder'</span><span class="p">,</span> <span class="s1">'mark ii'</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="p">(</span><span class="s1">'viper'</span><span class="p">,</span> <span class="s1">'mark ii'</span><span class="p">),</span> <span class="p">(</span><span class="s1">'viper'</span><span class="p">,</span> <span class="s1">'mark iii'</span><span class="p">)</span>
 <span class="gp">... </span><span class="p">]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">index</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">MultiIndex</span><span class="o">.</span><span class="n">from_tuples</span><span class="p">(</span><span class="n">tuples</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">values</span> <span class="o">=</span> <span class="p">[[</span><span class="mi">12</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">4</span><span class="p">],</span> <span class="p">[</span><span class="mi">10</span><span class="p">,</span> <span class="mi">20</span><span class="p">],</span>
 <span class="gp">... </span>          <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">],</span> <span class="p">[</span><span class="mi">7</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span> <span class="p">[</span><span class="mi">16</span><span class="p">,</span> <span class="mi">36</span><span class="p">]]</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">values</span><span class="p">,</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;max_speed&#39;</span><span class="p">,</span> <span class="s1">&#39;shield&#39;</span><span class="p">],</span> <span class="n">index</span><span class="o">=</span><span class="n">index</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">values</span><span class="p">,</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">'max_speed'</span><span class="p">,</span> <span class="s1">'shield'</span><span class="p">],</span> <span class="n">index</span><span class="o">=</span><span class="n">index</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">df</span>
 <span class="go">                     max_speed  shield</span>
 <span class="go">cobra      mark i           12       2</span>
@@ -281,14 +285,14 @@ the start and stop of the slice are included.</p>
 </pre></div>
 </div>
 <p>Single label. Note this returns a DataFrame with a single index.</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">&#39;cobra&#39;</span><span class="p">]</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">'cobra'</span><span class="p">]</span>
 <span class="go">         max_speed  shield</span>
 <span class="go">mark i          12       2</span>
 <span class="go">mark ii          0       4</span>
 </pre></div>
 </div>
 <p>Single index tuple. Note this returns a Series.</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[(</span><span class="s1">&#39;cobra&#39;</span><span class="p">,</span> <span class="s1">&#39;mark ii&#39;</span><span class="p">)]</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[(</span><span class="s1">'cobra'</span><span class="p">,</span> <span class="s1">'mark ii'</span><span class="p">)]</span>
 <span class="go">max_speed    0</span>
 <span class="go">shield       4</span>
 <span class="go">Name: (cobra, mark ii), dtype: int64</span>
@@ -296,25 +300,25 @@ the start and stop of the slice are included.</p>
 </div>
 <p>Single label for row and column. Similar to passing in a tuple, this
 returns a Series.</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">&#39;cobra&#39;</span><span class="p">,</span> <span class="s1">&#39;mark i&#39;</span><span class="p">]</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">'cobra'</span><span class="p">,</span> <span class="s1">'mark i'</span><span class="p">]</span>
 <span class="go">max_speed    12</span>
 <span class="go">shield        2</span>
 <span class="go">Name: (cobra, mark i), dtype: int64</span>
 </pre></div>
 </div>
 <p>Single tuple. Note using <code class="docutils literal notranslate"><span class="pre">[[]]</span></code> returns a DataFrame.</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[[(</span><span class="s1">&#39;cobra&#39;</span><span class="p">,</span> <span class="s1">&#39;mark ii&#39;</span><span class="p">)]]</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[[(</span><span class="s1">'cobra'</span><span class="p">,</span> <span class="s1">'mark ii'</span><span class="p">)]]</span>
 <span class="go">               max_speed  shield</span>
 <span class="go">cobra mark ii          0       4</span>
 </pre></div>
 </div>
 <p>Single tuple for the index with a single label for the column</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[(</span><span class="s1">&#39;cobra&#39;</span><span class="p">,</span> <span class="s1">&#39;mark i&#39;</span><span class="p">),</span> <span class="s1">&#39;shield&#39;</span><span class="p">]</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[(</span><span class="s1">'cobra'</span><span class="p">,</span> <span class="s1">'mark i'</span><span class="p">),</span> <span class="s1">'shield'</span><span class="p">]</span>
 <span class="go">2</span>
 </pre></div>
 </div>
 <p>Slice from index tuple to single label</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[(</span><span class="s1">&#39;cobra&#39;</span><span class="p">,</span> <span class="s1">&#39;mark i&#39;</span><span class="p">):</span><span class="s1">&#39;viper&#39;</span><span class="p">]</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[(</span><span class="s1">'cobra'</span><span class="p">,</span> <span class="s1">'mark i'</span><span class="p">):</span><span class="s1">'viper'</span><span class="p">]</span>
 <span class="go">                     max_speed  shield</span>
 <span class="go">cobra      mark i           12       2</span>
 <span class="go">           mark ii           0       4</span>
@@ -325,7 +329,7 @@ returns a Series.</p>
 </pre></div>
 </div>
 <p>Slice from index tuple to index tuple</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[(</span><span class="s1">&#39;cobra&#39;</span><span class="p">,</span> <span class="s1">&#39;mark i&#39;</span><span class="p">):(</span><span class="s1">&#39;viper&#39;</span><span class="p">,</span> <span class="s1">&#39;mark ii&#39;</span><span class="p">)]</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[(</span><span class="s1">'cobra'</span><span class="p">,</span> <span class="s1">'mark i'</span><span class="p">):(</span><span class="s1">'viper'</span><span class="p">,</span> <span class="s1">'mark ii'</span><span class="p">)]</span>
 <span class="go">                    max_speed  shield</span>
 <span class="go">cobra      mark i          12       2</span>
 <span class="go">           mark ii          0       4</span>

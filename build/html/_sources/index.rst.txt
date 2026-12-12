@@ -32,4 +32,5 @@ Contenido
    help/modules.rst
    Python_turtle/turtle.rst 
    Python_Pandas/pandas.rst
+   help/lista_modulos_base.rst
 

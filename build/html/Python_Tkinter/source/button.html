@@ -15,8 +15,8 @@
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
       <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="../../_static/documentation_options.js?v=2709fde1"></script>
-      <script src="../../_static/doctools.js?v=9a2dae69"></script>
-      <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" /> 
@@ -54,6 +54,10 @@
 <li class="toctree-l1"><a class="reference internal" href="../../ejercicio_calculo_de_probabilidades.html">Cálculo de Probabilidades</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../help/index2.html">HELP</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../index2.html">Tkinter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../help/modules.html">Please wait a moment while I gather a list of all available modules…</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../Python_turtle/turtle.html">Help on module turtle:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../Python_Pandas/pandas.html">Help on package pandas:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../help/lista_modulos_base.html">lista_modulos_base</a></li>
 </ul>
 
         </div>
@@ -97,11 +101,11 @@ by clicking it.</p>
 </div>
 <p>Define a callback function (optional): If the button is intended to perform an action, define a Python function or method that will be executed when the button is clicked.</p>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">on_button_click</span><span class="p">():</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Button clicked!&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Button clicked!"</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>Create the Button widget: Instantiate a tk.Button object, passing the parent widget (usually root) and configuring its properties.</p>
-<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">button</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Button</span><span class="p">(</span><span class="n">root</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">&quot;Click Me&quot;</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">on_button_click</span><span class="p">)</span>
+<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">button</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Button</span><span class="p">(</span><span class="n">root</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"Click Me"</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">on_button_click</span><span class="p">)</span>
 </pre></div>
 </div>
 <ul class="simple">
@@ -132,12 +136,12 @@ by clicking it.</p>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">tkinter</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">tk</span>
 
 <span class="k">def</span><span class="w"> </span><span class="nf">greet</span><span class="p">():</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Hello from the button!&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Hello from the button!"</span><span class="p">)</span>
 
 <span class="n">root</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Tk</span><span class="p">()</span>
-<span class="n">root</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">&quot;Button Example&quot;</span><span class="p">)</span>
+<span class="n">root</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"Button Example"</span><span class="p">)</span>
 
-<span class="n">my_button</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Button</span><span class="p">(</span><span class="n">root</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">&quot;Say Hello&quot;</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">greet</span><span class="p">,</span> <span class="n">bg</span><span class="o">=</span><span class="s2">&quot;lightblue&quot;</span><span class="p">,</span> <span class="n">fg</span><span class="o">=</span><span class="s2">&quot;darkblue&quot;</span><span class="p">)</span>
+<span class="n">my_button</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Button</span><span class="p">(</span><span class="n">root</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"Say Hello"</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">greet</span><span class="p">,</span> <span class="n">bg</span><span class="o">=</span><span class="s2">"lightblue"</span><span class="p">,</span> <span class="n">fg</span><span class="o">=</span><span class="s2">"darkblue"</span><span class="p">)</span>
 <span class="n">my_button</span><span class="o">.</span><span class="n">pack</span><span class="p">(</span><span class="n">pady</span><span class="o">=</span><span class="mi">20</span><span class="p">)</span>
 
 <span class="n">root</span><span class="o">.</span><span class="n">mainloop</span><span class="p">()</span>
@@ -195,29 +199,29 @@ Then, it creates a tkinter window (root) and a button within it, configured with
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">tkinter</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">tk</span>
 
 <span class="k">def</span><span class="w"> </span><span class="nf">button_clicked</span><span class="p">():</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Button clicked!&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Button clicked!"</span><span class="p">)</span>
 
 <span class="n">root</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Tk</span><span class="p">()</span>
 
 <span class="c1"># Creating a button with specified options</span>
 <span class="n">button</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Button</span><span class="p">(</span><span class="n">root</span><span class="p">,</span>
-                <span class="n">text</span><span class="o">=</span><span class="s2">&quot;Click Me&quot;</span><span class="p">,</span>
+                <span class="n">text</span><span class="o">=</span><span class="s2">"Click Me"</span><span class="p">,</span>
                 <span class="n">command</span><span class="o">=</span><span class="n">button_clicked</span><span class="p">,</span>
-                <span class="n">activebackground</span><span class="o">=</span><span class="s2">&quot;blue&quot;</span><span class="p">,</span>
-                <span class="n">activeforeground</span><span class="o">=</span><span class="s2">&quot;white&quot;</span><span class="p">,</span>
-                <span class="n">anchor</span><span class="o">=</span><span class="s2">&quot;center&quot;</span><span class="p">,</span>
+                <span class="n">activebackground</span><span class="o">=</span><span class="s2">"blue"</span><span class="p">,</span>
+                <span class="n">activeforeground</span><span class="o">=</span><span class="s2">"white"</span><span class="p">,</span>
+                <span class="n">anchor</span><span class="o">=</span><span class="s2">"center"</span><span class="p">,</span>
                 <span class="n">bd</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span>
-                <span class="n">bg</span><span class="o">=</span><span class="s2">&quot;lightgray&quot;</span><span class="p">,</span>
-                <span class="n">cursor</span><span class="o">=</span><span class="s2">&quot;hand2&quot;</span><span class="p">,</span>
-                <span class="n">disabledforeground</span><span class="o">=</span><span class="s2">&quot;gray&quot;</span><span class="p">,</span>
-                <span class="n">fg</span><span class="o">=</span><span class="s2">&quot;black&quot;</span><span class="p">,</span>
-                <span class="n">font</span><span class="o">=</span><span class="p">(</span><span class="s2">&quot;Arial&quot;</span><span class="p">,</span> <span class="mi">12</span><span class="p">),</span>
+                <span class="n">bg</span><span class="o">=</span><span class="s2">"lightgray"</span><span class="p">,</span>
+                <span class="n">cursor</span><span class="o">=</span><span class="s2">"hand2"</span><span class="p">,</span>
+                <span class="n">disabledforeground</span><span class="o">=</span><span class="s2">"gray"</span><span class="p">,</span>
+                <span class="n">fg</span><span class="o">=</span><span class="s2">"black"</span><span class="p">,</span>
+                <span class="n">font</span><span class="o">=</span><span class="p">(</span><span class="s2">"Arial"</span><span class="p">,</span> <span class="mi">12</span><span class="p">),</span>
                 <span class="n">height</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span>
-                <span class="n">highlightbackground</span><span class="o">=</span><span class="s2">&quot;black&quot;</span><span class="p">,</span>
-                <span class="n">highlightcolor</span><span class="o">=</span><span class="s2">&quot;green&quot;</span><span class="p">,</span>
+                <span class="n">highlightbackground</span><span class="o">=</span><span class="s2">"black"</span><span class="p">,</span>
+                <span class="n">highlightcolor</span><span class="o">=</span><span class="s2">"green"</span><span class="p">,</span>
                 <span class="n">highlightthickness</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span>
-                <span class="n">justify</span><span class="o">=</span><span class="s2">&quot;center&quot;</span><span class="p">,</span>
-                <span class="n">overrelief</span><span class="o">=</span><span class="s2">&quot;raised&quot;</span><span class="p">,</span>
+                <span class="n">justify</span><span class="o">=</span><span class="s2">"center"</span><span class="p">,</span>
+                <span class="n">overrelief</span><span class="o">=</span><span class="s2">"raised"</span><span class="p">,</span>
                 <span class="n">padx</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span>
                 <span class="n">pady</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span>
                 <span class="n">width</span><span class="o">=</span><span class="mi">15</span><span class="p">,</span>
@@ -246,13 +250,13 @@ change color as it does not support modern graphics.</p>
 <span class="n">root</span> <span class="o">=</span> <span class="n">Tk</span><span class="p">()</span>
 
 <span class="c1"># Initialize tkinter window with dimensions 100x100</span>
-<span class="n">root</span><span class="o">.</span><span class="n">geometry</span><span class="p">(</span><span class="s1">&#39;100x100&#39;</span><span class="p">)</span>
+<span class="n">root</span><span class="o">.</span><span class="n">geometry</span><span class="p">(</span><span class="s1">'100x100'</span><span class="p">)</span>
 
-<span class="n">btn</span> <span class="o">=</span> <span class="n">Button</span><span class="p">(</span><span class="n">root</span><span class="p">,</span> <span class="n">text</span> <span class="o">=</span> <span class="s1">&#39;Click me !&#39;</span><span class="p">,</span>
+<span class="n">btn</span> <span class="o">=</span> <span class="n">Button</span><span class="p">(</span><span class="n">root</span><span class="p">,</span> <span class="n">text</span> <span class="o">=</span> <span class="s1">'Click me !'</span><span class="p">,</span>
              <span class="n">command</span> <span class="o">=</span> <span class="n">root</span><span class="o">.</span><span class="n">destroy</span><span class="p">)</span>
 
 <span class="c1"># Set the position of button on the top of window</span>
-<span class="n">btn</span><span class="o">.</span><span class="n">pack</span><span class="p">(</span><span class="n">side</span> <span class="o">=</span> <span class="s1">&#39;top&#39;</span><span class="p">)</span>
+<span class="n">btn</span><span class="o">.</span><span class="n">pack</span><span class="p">(</span><span class="n">side</span> <span class="o">=</span> <span class="s1">'top'</span><span class="p">)</span>
 
 <span class="n">root</span><span class="o">.</span><span class="n">mainloop</span><span class="p">()</span>
 </pre></div>

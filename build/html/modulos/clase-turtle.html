@@ -15,8 +15,8 @@
       <script src="../_static/jquery.js?v=5d32c60e"></script>
       <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="../_static/documentation_options.js?v=2709fde1"></script>
-      <script src="../_static/doctools.js?v=9a2dae69"></script>
-      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" /> 
@@ -54,6 +54,10 @@
 <li class="toctree-l1"><a class="reference internal" href="../ejercicio_calculo_de_probabilidades.html">Cálculo de Probabilidades</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../help/index2.html">HELP</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../Python_Tkinter/index2.html">Tkinter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../help/modules.html">Please wait a moment while I gather a list of all available modules…</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Python_turtle/turtle.html">Help on module turtle:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Python_Pandas/pandas.html">Help on package pandas:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../help/lista_modulos_base.html">lista_modulos_base</a></li>
 </ul>
 
         </div>
@@ -106,7 +110,7 @@ turtle is headed. Do not change the turtle’s heading.</p>
 <p>Called just before drawing a shape to be filled.</p>
 <p>No argument.</p>
 <p>Example:</p>
-<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">color</span><span class="p">(</span><span class="s2">&quot;black&quot;</span><span class="p">,</span> <span class="s2">&quot;red&quot;</span><span class="p">)</span>
+<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">color</span><span class="p">(</span><span class="s2">"black"</span><span class="p">,</span> <span class="s2">"red"</span><span class="p">)</span>
 <span class="n">begin_fill</span><span class="p">()</span>
 <span class="n">circle</span><span class="p">(</span><span class="mi">60</span><span class="p">)</span>
 <span class="n">end_fill</span><span class="p">()</span>
@@ -118,13 +122,13 @@ turtle is headed. Do not change the turtle’s heading.</p>
 <p>Arguments (if given): a color string or three numbers
 in the range 0..colormode or a 3-tuple of such numbers.</p>
 <p>Example:</p>
-<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">bgcolor</span><span class="p">(</span><span class="s2">&quot;orange&quot;</span><span class="p">)</span>
+<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">bgcolor</span><span class="p">(</span><span class="s2">"orange"</span><span class="p">)</span>
 <span class="n">bgcolor</span><span class="p">()</span>
-<span class="s1">&#39;orange&#39;</span>
+<span class="s1">'orange'</span>
 
 <span class="n">bgcolor</span><span class="p">(</span><span class="mf">0.5</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mf">0.5</span><span class="p">)</span>
 <span class="n">bgcolor</span><span class="p">()</span>
-<span class="s1">&#39;#800080&#39;</span>
+<span class="s1">'#800080'</span>
 </pre></div>
 </div>
 <p><strong>bye</strong></p>
@@ -169,11 +173,11 @@ in the range 0..colormode or a 3-tuple of such numbers.</p>
 </div>
 <p><strong>clear</strong></p>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">turtle</span><span class="o">.</span><span class="n">clear</span> <span class="o">=</span> <span class="n">clear</span><span class="p">()</span>
- <span class="n">Delete</span> <span class="n">the</span> <span class="n">turtle</span><span class="s1">&#39;s drawings from the screen. Do not move</span>
+ <span class="n">Delete</span> <span class="n">the</span> <span class="n">turtle</span><span class="s1">'s drawings from the screen. Do not move</span>
 
  <span class="n">No</span> <span class="n">arguments</span><span class="o">.</span>
 
- <span class="n">Delete</span> <span class="n">the</span> <span class="n">turtle</span><span class="s1">&#39;s drawings from the screen. Do not move</span>
+ <span class="n">Delete</span> <span class="n">the</span> <span class="n">turtle</span><span class="s1">'s drawings from the screen. Do not move</span>
  <span class="n">State</span> <span class="ow">and</span> <span class="n">position</span> <span class="n">of</span> <span class="n">the</span> <span class="n">turtle</span> <span class="k">as</span> <span class="n">well</span> <span class="k">as</span> <span class="n">drawings</span> <span class="n">of</span> <span class="n">other</span>
  <span class="n">turtles</span> <span class="n">are</span> <span class="ow">not</span> <span class="n">affected</span><span class="o">.</span>
 
@@ -219,13 +223,13 @@ no backgroundimage, no eventbindings and tracing on.</p>
  <span class="n">For</span> <span class="n">more</span> <span class="n">info</span> <span class="n">see</span><span class="p">:</span> <span class="n">pencolor</span><span class="p">,</span> <span class="n">fillcolor</span>
 
  <span class="n">Example</span><span class="p">:</span>
- <span class="o">&gt;&gt;&gt;</span> <span class="n">color</span><span class="p">(</span><span class="s1">&#39;red&#39;</span><span class="p">,</span> <span class="s1">&#39;green&#39;</span><span class="p">)</span>
+ <span class="o">&gt;&gt;&gt;</span> <span class="n">color</span><span class="p">(</span><span class="s1">'red'</span><span class="p">,</span> <span class="s1">'green'</span><span class="p">)</span>
  <span class="o">&gt;&gt;&gt;</span> <span class="n">color</span><span class="p">()</span>
- <span class="p">(</span><span class="s1">&#39;red&#39;</span><span class="p">,</span> <span class="s1">&#39;green&#39;</span><span class="p">)</span>
+ <span class="p">(</span><span class="s1">'red'</span><span class="p">,</span> <span class="s1">'green'</span><span class="p">)</span>
  <span class="o">&gt;&gt;&gt;</span> <span class="n">colormode</span><span class="p">(</span><span class="mi">255</span><span class="p">)</span>
  <span class="o">&gt;&gt;&gt;</span> <span class="n">color</span><span class="p">((</span><span class="mi">40</span><span class="p">,</span> <span class="mi">80</span><span class="p">,</span> <span class="mi">120</span><span class="p">),</span> <span class="p">(</span><span class="mi">160</span><span class="p">,</span> <span class="mi">200</span><span class="p">,</span> <span class="mi">240</span><span class="p">))</span>
  <span class="o">&gt;&gt;&gt;</span> <span class="n">color</span><span class="p">()</span>
- <span class="p">(</span><span class="s1">&#39;#285078&#39;</span><span class="p">,</span> <span class="s1">&#39;#a0c8f0&#39;</span><span class="p">)</span>
+ <span class="p">(</span><span class="s1">'#285078'</span><span class="p">,</span> <span class="s1">'#a0c8f0'</span><span class="p">)</span>
 </pre></div>
 </div>
 <p><strong>degrees</strong></p>
@@ -236,7 +240,7 @@ no backgroundimage, no eventbindings and tracing on.</p>
  <span class="n">fullcircle</span> <span class="o">-</span>  <span class="n">a</span> <span class="n">number</span>
 
  <span class="n">Set</span> <span class="n">angle</span> <span class="n">measurement</span> <span class="n">units</span><span class="p">,</span> <span class="n">i</span><span class="o">.</span> <span class="n">e</span><span class="o">.</span> <span class="nb">set</span> <span class="n">number</span>
- <span class="n">of</span> <span class="s1">&#39;degrees&#39;</span> <span class="k">for</span> <span class="n">a</span> <span class="n">full</span> <span class="n">circle</span><span class="o">.</span> <span class="n">Default</span> <span class="n">value</span> <span class="ow">is</span>
+ <span class="n">of</span> <span class="s1">'degrees'</span> <span class="k">for</span> <span class="n">a</span> <span class="n">full</span> <span class="n">circle</span><span class="o">.</span> <span class="n">Default</span> <span class="n">value</span> <span class="ow">is</span>
  <span class="mi">360</span> <span class="n">degrees</span><span class="o">.</span>
 
  <span class="n">Example</span><span class="p">:</span>
@@ -290,7 +294,7 @@ no backgroundimage, no eventbindings and tracing on.</p>
 </div>
 <p><strong>done</strong></p>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">turtle</span><span class="o">.</span><span class="n">done</span> <span class="o">=</span> <span class="n">mainloop</span><span class="p">()</span>
- <span class="n">Starts</span> <span class="n">event</span> <span class="n">loop</span> <span class="o">-</span> <span class="n">calling</span> <span class="n">Tkinter</span><span class="s1">&#39;s mainloop function.</span>
+ <span class="n">Starts</span> <span class="n">event</span> <span class="n">loop</span> <span class="o">-</span> <span class="n">calling</span> <span class="n">Tkinter</span><span class="s1">'s mainloop function.</span>
 
  <span class="n">No</span> <span class="n">argument</span><span class="o">.</span>
 
@@ -315,7 +319,7 @@ no backgroundimage, no eventbindings and tracing on.</p>
 
  <span class="n">Example</span><span class="p">:</span>
  <span class="o">&gt;&gt;&gt;</span> <span class="n">dot</span><span class="p">()</span>
- <span class="o">&gt;&gt;&gt;</span> <span class="n">fd</span><span class="p">(</span><span class="mi">50</span><span class="p">);</span> <span class="n">dot</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="s2">&quot;blue&quot;</span><span class="p">);</span> <span class="n">fd</span><span class="p">(</span><span class="mi">50</span><span class="p">)</span>
+ <span class="o">&gt;&gt;&gt;</span> <span class="n">fd</span><span class="p">(</span><span class="mi">50</span><span class="p">);</span> <span class="n">dot</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="s2">"blue"</span><span class="p">);</span> <span class="n">fd</span><span class="p">(</span><span class="mi">50</span><span class="p">)</span>
 </pre></div>
 </div>
 <p><strong>down</strong></p>
@@ -336,7 +340,7 @@ no backgroundimage, no eventbindings and tracing on.</p>
 <span class="n">No</span> <span class="n">argument</span><span class="o">.</span>
 
 <span class="n">Example</span><span class="p">:</span>
-<span class="o">&gt;&gt;&gt;</span> <span class="n">color</span><span class="p">(</span><span class="s2">&quot;black&quot;</span><span class="p">,</span> <span class="s2">&quot;red&quot;</span><span class="p">)</span>
+<span class="o">&gt;&gt;&gt;</span> <span class="n">color</span><span class="p">(</span><span class="s2">"black"</span><span class="p">,</span> <span class="s2">"red"</span><span class="p">)</span>
 <span class="o">&gt;&gt;&gt;</span> <span class="n">begin_fill</span><span class="p">()</span>
 <span class="o">&gt;&gt;&gt;</span> <span class="n">circle</span><span class="p">(</span><span class="mi">60</span><span class="p">)</span>
 <span class="o">&gt;&gt;&gt;</span> <span class="n">end_fill</span><span class="p">()</span>
@@ -349,10 +353,10 @@ no backgroundimage, no eventbindings and tracing on.</p>
  <span class="n">No</span> <span class="n">arguments</span><span class="o">.</span>
 
  <span class="n">Bind</span> <span class="n">bye</span><span class="p">()</span> <span class="n">method</span> <span class="n">to</span> <span class="n">mouseclick</span> <span class="n">on</span> <span class="n">TurtleScreen</span><span class="o">.</span>
- <span class="n">If</span> <span class="s2">&quot;using_IDLE&quot;</span> <span class="o">-</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">configuration</span> <span class="n">dictionary</span> <span class="ow">is</span> <span class="kc">False</span>
+ <span class="n">If</span> <span class="s2">"using_IDLE"</span> <span class="o">-</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">configuration</span> <span class="n">dictionary</span> <span class="ow">is</span> <span class="kc">False</span>
  <span class="p">(</span><span class="n">default</span> <span class="n">value</span><span class="p">),</span> <span class="n">enter</span> <span class="n">mainloop</span><span class="o">.</span>
  <span class="n">If</span> <span class="n">IDLE</span> <span class="k">with</span> <span class="o">-</span><span class="n">n</span> <span class="n">switch</span> <span class="p">(</span><span class="n">no</span> <span class="n">subprocess</span><span class="p">)</span> <span class="ow">is</span> <span class="n">used</span><span class="p">,</span> <span class="n">this</span> <span class="n">value</span> <span class="n">should</span> <span class="n">be</span>
- <span class="nb">set</span> <span class="n">to</span> <span class="kc">True</span> <span class="ow">in</span> <span class="n">turtle</span><span class="o">.</span><span class="n">cfg</span><span class="o">.</span> <span class="n">In</span> <span class="n">this</span> <span class="n">case</span> <span class="n">IDLE</span><span class="s1">&#39;s mainloop</span>
+ <span class="nb">set</span> <span class="n">to</span> <span class="kc">True</span> <span class="ow">in</span> <span class="n">turtle</span><span class="o">.</span><span class="n">cfg</span><span class="o">.</span> <span class="n">In</span> <span class="n">this</span> <span class="n">case</span> <span class="n">IDLE</span><span class="s1">'s mainloop</span>
  <span class="ow">is</span> <span class="n">active</span> <span class="n">also</span> <span class="k">for</span> <span class="n">the</span> <span class="n">client</span> <span class="n">script</span><span class="o">.</span>
 
  <span class="n">This</span> <span class="ow">is</span> <span class="n">a</span> <span class="n">method</span> <span class="n">of</span> <span class="n">the</span> <span class="n">Screen</span><span class="o">-</span><span class="k">class</span><span class="w"> </span><span class="nc">and</span> <span class="ow">not</span> <span class="n">available</span> <span class="k">for</span>
@@ -396,7 +400,7 @@ no backgroundimage, no eventbindings and tracing on.</p>
      <span class="n">possibly</span> <span class="ow">in</span> <span class="nb">hex</span><span class="o">-</span><span class="n">number</span> <span class="nb">format</span> <span class="p">(</span><span class="n">see</span> <span class="n">example</span><span class="p">)</span><span class="o">.</span>
      <span class="n">May</span> <span class="n">be</span> <span class="n">used</span> <span class="k">as</span> <span class="nb">input</span> <span class="n">to</span> <span class="n">another</span> <span class="n">color</span><span class="o">/</span><span class="n">pencolor</span><span class="o">/</span><span class="n">fillcolor</span> <span class="n">call</span><span class="o">.</span>
    <span class="o">-</span> <span class="n">fillcolor</span><span class="p">(</span><span class="n">colorstring</span><span class="p">)</span>
-     <span class="n">s</span> <span class="ow">is</span> <span class="n">a</span> <span class="n">Tk</span> <span class="n">color</span> <span class="n">specification</span> <span class="n">string</span><span class="p">,</span> <span class="n">such</span> <span class="k">as</span> <span class="s2">&quot;red&quot;</span> <span class="ow">or</span> <span class="s2">&quot;yellow&quot;</span>
+     <span class="n">s</span> <span class="ow">is</span> <span class="n">a</span> <span class="n">Tk</span> <span class="n">color</span> <span class="n">specification</span> <span class="n">string</span><span class="p">,</span> <span class="n">such</span> <span class="k">as</span> <span class="s2">"red"</span> <span class="ow">or</span> <span class="s2">"yellow"</span>
    <span class="o">-</span> <span class="n">fillcolor</span><span class="p">((</span><span class="n">r</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="n">b</span><span class="p">))</span>
      <span class="o">*</span><span class="n">a</span> <span class="nb">tuple</span><span class="o">*</span> <span class="n">of</span> <span class="n">r</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="ow">and</span> <span class="n">b</span><span class="p">,</span> <span class="n">which</span> <span class="n">represent</span><span class="p">,</span> <span class="n">an</span> <span class="n">RGB</span> <span class="n">color</span><span class="p">,</span>
      <span class="ow">and</span> <span class="n">each</span> <span class="n">of</span> <span class="n">r</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="ow">and</span> <span class="n">b</span> <span class="n">are</span> <span class="ow">in</span> <span class="n">the</span> <span class="nb">range</span> <span class="mf">0.</span><span class="o">.</span><span class="n">colormode</span><span class="p">,</span>
@@ -409,7 +413,7 @@ no backgroundimage, no eventbindings and tracing on.</p>
  <span class="k">with</span> <span class="n">the</span> <span class="n">newly</span> <span class="nb">set</span> <span class="n">fillcolor</span><span class="o">.</span>
 
  <span class="n">Example</span><span class="p">:</span>
- <span class="o">&gt;&gt;&gt;</span> <span class="n">fillcolor</span><span class="p">(</span><span class="s1">&#39;violet&#39;</span><span class="p">)</span>
+ <span class="o">&gt;&gt;&gt;</span> <span class="n">fillcolor</span><span class="p">(</span><span class="s1">'violet'</span><span class="p">)</span>
  <span class="o">&gt;&gt;&gt;</span> <span class="n">col</span> <span class="o">=</span> <span class="n">pencolor</span><span class="p">()</span>
  <span class="o">&gt;&gt;&gt;</span> <span class="n">fillcolor</span><span class="p">(</span><span class="n">col</span><span class="p">)</span>
  <span class="o">&gt;&gt;&gt;</span> <span class="n">fillcolor</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mf">.5</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
@@ -453,7 +457,7 @@ no backgroundimage, no eventbindings and tracing on.</p>
  <span class="o">--</span><span class="ow">or</span><span class="p">:</span> <span class="n">goto</span><span class="p">(</span><span class="n">vec</span><span class="p">)</span>          <span class="c1"># e.g. as returned by pos()</span>
 
  <span class="n">Move</span> <span class="n">turtle</span> <span class="n">to</span> <span class="n">an</span> <span class="n">absolute</span> <span class="n">position</span><span class="o">.</span> <span class="n">If</span> <span class="n">the</span> <span class="n">pen</span> <span class="ow">is</span> <span class="n">down</span><span class="p">,</span>
- <span class="n">a</span> <span class="n">line</span> <span class="n">will</span> <span class="n">be</span> <span class="n">drawn</span><span class="o">.</span> <span class="n">The</span> <span class="n">turtle</span><span class="s1">&#39;s orientation does not change.</span>
+ <span class="n">a</span> <span class="n">line</span> <span class="n">will</span> <span class="n">be</span> <span class="n">drawn</span><span class="o">.</span> <span class="n">The</span> <span class="n">turtle</span><span class="s1">'s orientation does not change.</span>
 
  <span class="n">Example</span><span class="p">:</span>
  <span class="o">&gt;&gt;&gt;</span> <span class="n">tp</span> <span class="o">=</span> <span class="n">pos</span><span class="p">()</span>
@@ -485,7 +489,7 @@ no backgroundimage, no eventbindings and tracing on.</p>
 </div>
 <p><strong>isdown</strong></p>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">turtle</span><span class="o">.</span><span class="n">isdown</span> <span class="o">=</span> <span class="n">isdown</span><span class="p">()</span>
- <span class="n">Return</span> <span class="kc">True</span> <span class="k">if</span> <span class="n">pen</span> <span class="ow">is</span> <span class="n">down</span><span class="p">,</span> <span class="kc">False</span> <span class="k">if</span> <span class="n">it</span><span class="s1">&#39;s up.</span>
+ <span class="n">Return</span> <span class="kc">True</span> <span class="k">if</span> <span class="n">pen</span> <span class="ow">is</span> <span class="n">down</span><span class="p">,</span> <span class="kc">False</span> <span class="k">if</span> <span class="n">it</span><span class="s1">'s up.</span>
 
  <span class="n">No</span> <span class="n">argument</span><span class="o">.</span>
 
@@ -521,7 +525,7 @@ no backgroundimage, no eventbindings and tracing on.</p>
 </div>
 <p><strong>mainloop</strong></p>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">turtle</span><span class="o">.</span><span class="n">mainloop</span> <span class="o">=</span> <span class="n">mainloop</span><span class="p">()</span>
- <span class="n">Starts</span> <span class="n">event</span> <span class="n">loop</span> <span class="o">-</span> <span class="n">calling</span> <span class="n">Tkinter</span><span class="s1">&#39;s mainloop function.</span>
+ <span class="n">Starts</span> <span class="n">event</span> <span class="n">loop</span> <span class="o">-</span> <span class="n">calling</span> <span class="n">Tkinter</span><span class="s1">'s mainloop function.</span>
 
  <span class="n">No</span> <span class="n">argument</span><span class="o">.</span>
 
@@ -555,26 +559,26 @@ no backgroundimage, no eventbindings and tracing on.</p>
 </div>
 <p><strong>pen</strong></p>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">turtle</span><span class="o">.</span><span class="n">pen</span> <span class="o">=</span> <span class="n">pen</span><span class="p">(</span><span class="n">pen</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">**</span><span class="n">pendict</span><span class="p">)</span>
- <span class="n">Return</span> <span class="ow">or</span> <span class="nb">set</span> <span class="n">the</span> <span class="n">pen</span><span class="s1">&#39;s attributes.</span>
+ <span class="n">Return</span> <span class="ow">or</span> <span class="nb">set</span> <span class="n">the</span> <span class="n">pen</span><span class="s1">'s attributes.</span>
 
  <span class="n">Arguments</span><span class="p">:</span>
      <span class="n">pen</span> <span class="o">--</span> <span class="n">a</span> <span class="n">dictionary</span> <span class="k">with</span> <span class="n">some</span> <span class="ow">or</span> <span class="nb">all</span> <span class="n">of</span> <span class="n">the</span> <span class="n">below</span> <span class="n">listed</span> <span class="n">keys</span><span class="o">.</span>
      <span class="o">**</span><span class="n">pendict</span> <span class="o">--</span> <span class="n">one</span> <span class="ow">or</span> <span class="n">more</span> <span class="n">keyword</span><span class="o">-</span><span class="n">arguments</span> <span class="k">with</span> <span class="n">the</span> <span class="n">below</span>
                   <span class="n">listed</span> <span class="n">keys</span> <span class="k">as</span> <span class="n">keywords</span><span class="o">.</span>
 
- <span class="n">Return</span> <span class="ow">or</span> <span class="nb">set</span> <span class="n">the</span> <span class="n">pen</span><span class="s1">&#39;s attributes in a &#39;</span><span class="n">pen</span><span class="o">-</span><span class="n">dictionary</span><span class="s1">&#39;</span>
+ <span class="n">Return</span> <span class="ow">or</span> <span class="nb">set</span> <span class="n">the</span> <span class="n">pen</span><span class="s1">'s attributes in a '</span><span class="n">pen</span><span class="o">-</span><span class="n">dictionary</span><span class="s1">'</span>
  <span class="k">with</span> <span class="n">the</span> <span class="n">following</span> <span class="n">key</span><span class="o">/</span><span class="n">value</span> <span class="n">pairs</span><span class="p">:</span>
-    <span class="s2">&quot;shown&quot;</span>      <span class="p">:</span>   <span class="kc">True</span><span class="o">/</span><span class="kc">False</span>
-    <span class="s2">&quot;pendown&quot;</span>    <span class="p">:</span>   <span class="kc">True</span><span class="o">/</span><span class="kc">False</span>
-    <span class="s2">&quot;pencolor&quot;</span>   <span class="p">:</span>   <span class="n">color</span><span class="o">-</span><span class="n">string</span> <span class="ow">or</span> <span class="n">color</span><span class="o">-</span><span class="nb">tuple</span>
-    <span class="s2">&quot;fillcolor&quot;</span>  <span class="p">:</span>   <span class="n">color</span><span class="o">-</span><span class="n">string</span> <span class="ow">or</span> <span class="n">color</span><span class="o">-</span><span class="nb">tuple</span>
-    <span class="s2">&quot;pensize&quot;</span>    <span class="p">:</span>   <span class="n">positive</span> <span class="n">number</span>
-    <span class="s2">&quot;speed&quot;</span>      <span class="p">:</span>   <span class="n">number</span> <span class="ow">in</span> <span class="nb">range</span> <span class="mf">0..10</span>
-    <span class="s2">&quot;resizemode&quot;</span> <span class="p">:</span>   <span class="s2">&quot;auto&quot;</span> <span class="ow">or</span> <span class="s2">&quot;user&quot;</span> <span class="ow">or</span> <span class="s2">&quot;noresize&quot;</span>
-    <span class="s2">&quot;stretchfactor&quot;</span><span class="p">:</span> <span class="p">(</span><span class="n">positive</span> <span class="n">number</span><span class="p">,</span> <span class="n">positive</span> <span class="n">number</span><span class="p">)</span>
-    <span class="s2">&quot;shearfactor&quot;</span><span class="p">:</span>   <span class="n">number</span>
-    <span class="s2">&quot;outline&quot;</span>    <span class="p">:</span>   <span class="n">positive</span> <span class="n">number</span>
-    <span class="s2">&quot;tilt&quot;</span>       <span class="p">:</span>   <span class="n">number</span>
+    <span class="s2">"shown"</span>      <span class="p">:</span>   <span class="kc">True</span><span class="o">/</span><span class="kc">False</span>
+    <span class="s2">"pendown"</span>    <span class="p">:</span>   <span class="kc">True</span><span class="o">/</span><span class="kc">False</span>
+    <span class="s2">"pencolor"</span>   <span class="p">:</span>   <span class="n">color</span><span class="o">-</span><span class="n">string</span> <span class="ow">or</span> <span class="n">color</span><span class="o">-</span><span class="nb">tuple</span>
+    <span class="s2">"fillcolor"</span>  <span class="p">:</span>   <span class="n">color</span><span class="o">-</span><span class="n">string</span> <span class="ow">or</span> <span class="n">color</span><span class="o">-</span><span class="nb">tuple</span>
+    <span class="s2">"pensize"</span>    <span class="p">:</span>   <span class="n">positive</span> <span class="n">number</span>
+    <span class="s2">"speed"</span>      <span class="p">:</span>   <span class="n">number</span> <span class="ow">in</span> <span class="nb">range</span> <span class="mf">0..10</span>
+    <span class="s2">"resizemode"</span> <span class="p">:</span>   <span class="s2">"auto"</span> <span class="ow">or</span> <span class="s2">"user"</span> <span class="ow">or</span> <span class="s2">"noresize"</span>
+    <span class="s2">"stretchfactor"</span><span class="p">:</span> <span class="p">(</span><span class="n">positive</span> <span class="n">number</span><span class="p">,</span> <span class="n">positive</span> <span class="n">number</span><span class="p">)</span>
+    <span class="s2">"shearfactor"</span><span class="p">:</span>   <span class="n">number</span>
+    <span class="s2">"outline"</span>    <span class="p">:</span>   <span class="n">positive</span> <span class="n">number</span>
+    <span class="s2">"tilt"</span>       <span class="p">:</span>   <span class="n">number</span>
 
  <span class="n">This</span> <span class="n">dictionary</span> <span class="n">can</span> <span class="n">be</span> <span class="n">used</span> <span class="k">as</span> <span class="n">argument</span> <span class="k">for</span> <span class="n">a</span> <span class="n">subsequent</span>
  <span class="n">pen</span><span class="p">()</span><span class="o">-</span><span class="n">call</span> <span class="n">to</span> <span class="n">restore</span> <span class="n">the</span> <span class="n">former</span> <span class="n">pen</span><span class="o">-</span><span class="n">state</span><span class="o">.</span> <span class="n">Moreover</span> <span class="n">one</span>
@@ -583,23 +587,23 @@ no backgroundimage, no eventbindings and tracing on.</p>
 
 
  <span class="n">Examples</span><span class="p">:</span>
- <span class="o">&gt;&gt;&gt;</span> <span class="n">pen</span><span class="p">(</span><span class="n">fillcolor</span><span class="o">=</span><span class="s2">&quot;black&quot;</span><span class="p">,</span> <span class="n">pencolor</span><span class="o">=</span><span class="s2">&quot;red&quot;</span><span class="p">,</span> <span class="n">pensize</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
+ <span class="o">&gt;&gt;&gt;</span> <span class="n">pen</span><span class="p">(</span><span class="n">fillcolor</span><span class="o">=</span><span class="s2">"black"</span><span class="p">,</span> <span class="n">pencolor</span><span class="o">=</span><span class="s2">"red"</span><span class="p">,</span> <span class="n">pensize</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
  <span class="o">&gt;&gt;&gt;</span> <span class="n">pen</span><span class="p">()</span>
- <span class="p">{</span><span class="s1">&#39;pensize&#39;</span><span class="p">:</span> <span class="mi">10</span><span class="p">,</span> <span class="s1">&#39;shown&#39;</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span> <span class="s1">&#39;resizemode&#39;</span><span class="p">:</span> <span class="s1">&#39;auto&#39;</span><span class="p">,</span> <span class="s1">&#39;outline&#39;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span>
- <span class="s1">&#39;pencolor&#39;</span><span class="p">:</span> <span class="s1">&#39;red&#39;</span><span class="p">,</span> <span class="s1">&#39;pendown&#39;</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span> <span class="s1">&#39;fillcolor&#39;</span><span class="p">:</span> <span class="s1">&#39;black&#39;</span><span class="p">,</span>
- <span class="s1">&#39;stretchfactor&#39;</span><span class="p">:</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">),</span> <span class="s1">&#39;speed&#39;</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span> <span class="s1">&#39;shearfactor&#39;</span><span class="p">:</span> <span class="mf">0.0</span><span class="p">}</span>
+ <span class="p">{</span><span class="s1">'pensize'</span><span class="p">:</span> <span class="mi">10</span><span class="p">,</span> <span class="s1">'shown'</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span> <span class="s1">'resizemode'</span><span class="p">:</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="s1">'outline'</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span>
+ <span class="s1">'pencolor'</span><span class="p">:</span> <span class="s1">'red'</span><span class="p">,</span> <span class="s1">'pendown'</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span> <span class="s1">'fillcolor'</span><span class="p">:</span> <span class="s1">'black'</span><span class="p">,</span>
+ <span class="s1">'stretchfactor'</span><span class="p">:</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">),</span> <span class="s1">'speed'</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span> <span class="s1">'shearfactor'</span><span class="p">:</span> <span class="mf">0.0</span><span class="p">}</span>
  <span class="o">&gt;&gt;&gt;</span> <span class="n">penstate</span><span class="o">=</span><span class="n">pen</span><span class="p">()</span>
- <span class="o">&gt;&gt;&gt;</span> <span class="n">color</span><span class="p">(</span><span class="s2">&quot;yellow&quot;</span><span class="p">,</span><span class="s2">&quot;&quot;</span><span class="p">)</span>
+ <span class="o">&gt;&gt;&gt;</span> <span class="n">color</span><span class="p">(</span><span class="s2">"yellow"</span><span class="p">,</span><span class="s2">""</span><span class="p">)</span>
 <span class="o">&gt;&gt;&gt;</span> <span class="n">penup</span><span class="p">()</span>
  <span class="o">&gt;&gt;&gt;</span> <span class="n">pen</span><span class="p">()</span>
- <span class="p">{</span><span class="s1">&#39;pensize&#39;</span><span class="p">:</span> <span class="mi">10</span><span class="p">,</span> <span class="s1">&#39;shown&#39;</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span> <span class="s1">&#39;resizemode&#39;</span><span class="p">:</span> <span class="s1">&#39;auto&#39;</span><span class="p">,</span> <span class="s1">&#39;outline&#39;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span>
- <span class="s1">&#39;pencolor&#39;</span><span class="p">:</span> <span class="s1">&#39;yellow&#39;</span><span class="p">,</span> <span class="s1">&#39;pendown&#39;</span><span class="p">:</span> <span class="kc">False</span><span class="p">,</span> <span class="s1">&#39;fillcolor&#39;</span><span class="p">:</span> <span class="s1">&#39;&#39;</span><span class="p">,</span>
- <span class="s1">&#39;stretchfactor&#39;</span><span class="p">:</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">),</span> <span class="s1">&#39;speed&#39;</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span> <span class="s1">&#39;shearfactor&#39;</span><span class="p">:</span> <span class="mf">0.0</span><span class="p">}</span>
- <span class="o">&gt;&gt;&gt;</span> <span class="n">p</span><span class="o">.</span><span class="n">pen</span><span class="p">(</span><span class="n">penstate</span><span class="p">,</span> <span class="n">fillcolor</span><span class="o">=</span><span class="s2">&quot;green&quot;</span><span class="p">)</span>
+ <span class="p">{</span><span class="s1">'pensize'</span><span class="p">:</span> <span class="mi">10</span><span class="p">,</span> <span class="s1">'shown'</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span> <span class="s1">'resizemode'</span><span class="p">:</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="s1">'outline'</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span>
+ <span class="s1">'pencolor'</span><span class="p">:</span> <span class="s1">'yellow'</span><span class="p">,</span> <span class="s1">'pendown'</span><span class="p">:</span> <span class="kc">False</span><span class="p">,</span> <span class="s1">'fillcolor'</span><span class="p">:</span> <span class="s1">''</span><span class="p">,</span>
+ <span class="s1">'stretchfactor'</span><span class="p">:</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">),</span> <span class="s1">'speed'</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span> <span class="s1">'shearfactor'</span><span class="p">:</span> <span class="mf">0.0</span><span class="p">}</span>
+ <span class="o">&gt;&gt;&gt;</span> <span class="n">p</span><span class="o">.</span><span class="n">pen</span><span class="p">(</span><span class="n">penstate</span><span class="p">,</span> <span class="n">fillcolor</span><span class="o">=</span><span class="s2">"green"</span><span class="p">)</span>
  <span class="o">&gt;&gt;&gt;</span> <span class="n">p</span><span class="o">.</span><span class="n">pen</span><span class="p">()</span>
- <span class="p">{</span><span class="s1">&#39;pensize&#39;</span><span class="p">:</span> <span class="mi">10</span><span class="p">,</span> <span class="s1">&#39;shown&#39;</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span> <span class="s1">&#39;resizemode&#39;</span><span class="p">:</span> <span class="s1">&#39;auto&#39;</span><span class="p">,</span> <span class="s1">&#39;outline&#39;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span>
- <span class="s1">&#39;pencolor&#39;</span><span class="p">:</span> <span class="s1">&#39;red&#39;</span><span class="p">,</span> <span class="s1">&#39;pendown&#39;</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span> <span class="s1">&#39;fillcolor&#39;</span><span class="p">:</span> <span class="s1">&#39;green&#39;</span><span class="p">,</span>
- <span class="s1">&#39;stretchfactor&#39;</span><span class="p">:</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">),</span> <span class="s1">&#39;speed&#39;</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span> <span class="s1">&#39;shearfactor&#39;</span><span class="p">:</span> <span class="mf">0.0</span><span class="p">}</span>
+ <span class="p">{</span><span class="s1">'pensize'</span><span class="p">:</span> <span class="mi">10</span><span class="p">,</span> <span class="s1">'shown'</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span> <span class="s1">'resizemode'</span><span class="p">:</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="s1">'outline'</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span>
+ <span class="s1">'pencolor'</span><span class="p">:</span> <span class="s1">'red'</span><span class="p">,</span> <span class="s1">'pendown'</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span> <span class="s1">'fillcolor'</span><span class="p">:</span> <span class="s1">'green'</span><span class="p">,</span>
+ <span class="s1">'stretchfactor'</span><span class="p">:</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">),</span> <span class="s1">'speed'</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span> <span class="s1">'shearfactor'</span><span class="p">:</span> <span class="mf">0.0</span><span class="p">}</span>
 </pre></div>
 </div>
 <p><strong>pencolor</strong></p>
@@ -613,7 +617,7 @@ no backgroundimage, no eventbindings and tracing on.</p>
      <span class="n">possibly</span> <span class="ow">in</span> <span class="nb">hex</span><span class="o">-</span><span class="n">number</span> <span class="nb">format</span> <span class="p">(</span><span class="n">see</span> <span class="n">example</span><span class="p">)</span><span class="o">.</span>
      <span class="n">May</span> <span class="n">be</span> <span class="n">used</span> <span class="k">as</span> <span class="nb">input</span> <span class="n">to</span> <span class="n">another</span> <span class="n">color</span><span class="o">/</span><span class="n">pencolor</span><span class="o">/</span><span class="n">fillcolor</span> <span class="n">call</span><span class="o">.</span>
    <span class="o">-</span> <span class="n">pencolor</span><span class="p">(</span><span class="n">colorstring</span><span class="p">)</span>
-     <span class="n">s</span> <span class="ow">is</span> <span class="n">a</span> <span class="n">Tk</span> <span class="n">color</span> <span class="n">specification</span> <span class="n">string</span><span class="p">,</span> <span class="n">such</span> <span class="k">as</span> <span class="s2">&quot;red&quot;</span> <span class="ow">or</span> <span class="s2">&quot;yellow&quot;</span>
+     <span class="n">s</span> <span class="ow">is</span> <span class="n">a</span> <span class="n">Tk</span> <span class="n">color</span> <span class="n">specification</span> <span class="n">string</span><span class="p">,</span> <span class="n">such</span> <span class="k">as</span> <span class="s2">"red"</span> <span class="ow">or</span> <span class="s2">"yellow"</span>
    <span class="o">-</span> <span class="n">pencolor</span><span class="p">((</span><span class="n">r</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="n">b</span><span class="p">))</span>
      <span class="o">*</span><span class="n">a</span> <span class="nb">tuple</span><span class="o">*</span> <span class="n">of</span> <span class="n">r</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="ow">and</span> <span class="n">b</span><span class="p">,</span> <span class="n">which</span> <span class="n">represent</span><span class="p">,</span> <span class="n">an</span> <span class="n">RGB</span> <span class="n">color</span><span class="p">,</span>
      <span class="ow">and</span> <span class="n">each</span> <span class="n">of</span> <span class="n">r</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="ow">and</span> <span class="n">b</span> <span class="n">are</span> <span class="ow">in</span> <span class="n">the</span> <span class="nb">range</span> <span class="mf">0.</span><span class="o">.</span><span class="n">colormode</span><span class="p">,</span>
@@ -626,11 +630,11 @@ no backgroundimage, no eventbindings and tracing on.</p>
  <span class="k">with</span> <span class="n">the</span> <span class="n">newly</span> <span class="nb">set</span> <span class="n">pencolor</span><span class="o">.</span>
 
  <span class="n">Example</span><span class="p">:</span>
- <span class="o">&gt;&gt;&gt;</span> <span class="n">pencolor</span><span class="p">(</span><span class="s1">&#39;brown&#39;</span><span class="p">)</span>
+ <span class="o">&gt;&gt;&gt;</span> <span class="n">pencolor</span><span class="p">(</span><span class="s1">'brown'</span><span class="p">)</span>
  <span class="o">&gt;&gt;&gt;</span> <span class="n">tup</span> <span class="o">=</span> <span class="p">(</span><span class="mf">0.2</span><span class="p">,</span> <span class="mf">0.8</span><span class="p">,</span> <span class="mf">0.55</span><span class="p">)</span>
  <span class="o">&gt;&gt;&gt;</span> <span class="n">pencolor</span><span class="p">(</span><span class="n">tup</span><span class="p">)</span>
  <span class="o">&gt;&gt;&gt;</span> <span class="n">pencolor</span><span class="p">()</span>
- <span class="s1">&#39;#33cc8c&#39;</span>
+ <span class="s1">'#33cc8c'</span>
 </pre></div>
 </div>
 <p><strong>pendown</strong>

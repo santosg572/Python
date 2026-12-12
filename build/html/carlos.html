@@ -15,8 +15,8 @@
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="_static/documentation_options.js?v=2709fde1"></script>
-      <script src="_static/doctools.js?v=9a2dae69"></script>
-      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" /> 
@@ -54,6 +54,10 @@
 <li class="toctree-l1"><a class="reference internal" href="ejercicio_calculo_de_probabilidades.html">Cálculo de Probabilidades</a></li>
 <li class="toctree-l1"><a class="reference internal" href="help/index2.html">HELP</a></li>
 <li class="toctree-l1"><a class="reference internal" href="Python_Tkinter/index2.html">Tkinter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="help/modules.html">Please wait a moment while I gather a list of all available modules…</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Python_turtle/turtle.html">Help on module turtle:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Python_Pandas/pandas.html">Help on package pandas:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="help/lista_modulos_base.html">lista_modulos_base</a></li>
 </ul>
 
         </div>
@@ -83,11 +87,11 @@
   <section id="carlos">
 <h1>Carlos<a class="headerlink" href="#carlos" title="Link to this heading"></a></h1>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="c1"># -*- coding: utf-8 -*-</span>
-<span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">"""</span>
 <span class="sd">Created on Mon Sep  8 16:17:07 2025</span>
 
 <span class="sd">@author: Carlos Gil</span>
-<span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">"""</span>
 
 <span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
 
@@ -101,30 +105,30 @@
 <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">np1</span><span class="p">):</span>
   <span class="n">sum_y</span><span class="o">=</span> <span class="n">sum_y</span><span class="o">+</span> <span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">+</span><span class="n">y</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;La sumatoria de y es&#39;</span><span class="p">,</span> <span class="n">sum_y</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'La sumatoria de y es'</span><span class="p">,</span> <span class="n">sum_y</span><span class="p">)</span>
 
 <span class="n">media</span> <span class="o">=</span> <span class="p">(</span><span class="n">sum_y</span><span class="o">/</span><span class="p">(</span><span class="n">i</span><span class="o">-</span><span class="mi">1</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;La media de y es&#39;</span><span class="p">,</span> <span class="n">media</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'La media de y es'</span><span class="p">,</span> <span class="n">media</span><span class="p">)</span>
 
 <span class="n">sum_xy</span><span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">xi</span><span class="o">*</span><span class="n">yi</span> <span class="k">for</span> <span class="n">xi</span><span class="p">,</span> <span class="n">yi</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">))</span>
 
-<span class="nb">print</span> <span class="p">(</span><span class="s1">&#39;La suma de la multiplicacion de xy es&#39;</span><span class="p">,</span> <span class="n">sum_xy</span><span class="p">)</span>
+<span class="nb">print</span> <span class="p">(</span><span class="s1">'La suma de la multiplicacion de xy es'</span><span class="p">,</span> <span class="n">sum_xy</span><span class="p">)</span>
 
 <span class="n">sum_x</span><span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;La sumatoria de x es&#39;</span><span class="p">,</span> <span class="n">sum_x</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'La sumatoria de x es'</span><span class="p">,</span> <span class="n">sum_x</span><span class="p">)</span>
 
 <span class="n">avg</span> <span class="o">=</span> <span class="p">(</span><span class="n">sum_x</span><span class="o">/</span><span class="p">(</span><span class="n">i</span><span class="o">-</span><span class="mi">1</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;La media de x es&#39;</span><span class="p">,</span> <span class="n">avg</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'La media de x es'</span><span class="p">,</span> <span class="n">avg</span><span class="p">)</span>
 
 <span class="n">t1</span><span class="o">=</span> <span class="p">(</span><span class="n">sum_xy</span><span class="o">-</span><span class="p">(</span><span class="mi">10</span><span class="o">*</span><span class="p">(</span><span class="n">media</span><span class="o">*</span><span class="n">avg</span><span class="p">)))</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;El numerador es&#39;</span><span class="p">,</span> <span class="n">t1</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'El numerador es'</span><span class="p">,</span> <span class="n">t1</span><span class="p">)</span>
 
 <span class="n">sq</span> <span class="o">=</span> <span class="p">(</span><span class="n">sum_x</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;La sumatoria de x al cuadrado es&#39;</span><span class="p">,</span> <span class="n">sq</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'La sumatoria de x al cuadrado es'</span><span class="p">,</span> <span class="n">sq</span><span class="p">)</span>
 
 <span class="n">sqnum</span><span class="o">=</span> <span class="n">sq</span><span class="o">/</span><span class="mi">10</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;La sumatoria de x al cuadrado es&#39;</span><span class="p">,</span> <span class="n">sqnum</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'La sumatoria de x al cuadrado es'</span><span class="p">,</span> <span class="n">sqnum</span><span class="p">)</span>
 
 
 <span class="k">def</span><span class="w"> </span><span class="nf">sum_cuad_for</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
@@ -132,19 +136,19 @@
     <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">x</span><span class="p">:</span>
         <span class="n">suma</span> <span class="o">+=</span> <span class="n">x</span><span class="o">**</span><span class="mi">2</span>
     <span class="k">return</span> <span class="n">suma</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;La sumatoria de cuadrados de x es&#39;</span><span class="p">,</span> <span class="n">sum_cuad_for</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'La sumatoria de cuadrados de x es'</span><span class="p">,</span> <span class="n">sum_cuad_for</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>
 
 <span class="n">t2</span> <span class="o">=</span> <span class="p">((</span><span class="n">sum_cuad_for</span><span class="p">(</span><span class="n">x</span><span class="p">))</span><span class="o">-</span><span class="n">sqnum</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;El denominador es&#39;</span><span class="p">,</span><span class="n">t2</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'El denominador es'</span><span class="p">,</span><span class="n">t2</span><span class="p">)</span>
 
 <span class="c1">#para total</span>
 <span class="n">total</span><span class="o">=</span><span class="p">(</span><span class="n">t1</span><span class="o">/</span><span class="n">t2</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;La pendiente es&#39;</span><span class="p">,</span> <span class="n">total</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'La pendiente es'</span><span class="p">,</span> <span class="n">total</span><span class="p">)</span>
 
 <span class="n">intercepto</span><span class="o">=</span> <span class="p">(</span><span class="n">media</span><span class="o">-</span><span class="p">(</span><span class="n">avg</span><span class="o">+</span><span class="n">total</span><span class="p">))</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;El intercepto es&#39;</span><span class="p">,</span> <span class="n">intercepto</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'El intercepto es'</span><span class="p">,</span> <span class="n">intercepto</span><span class="p">)</span>
 </pre></div>
 </div>
 </section>

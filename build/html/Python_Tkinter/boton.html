@@ -15,8 +15,8 @@
       <script src="../_static/jquery.js?v=5d32c60e"></script>
       <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="../_static/documentation_options.js?v=2709fde1"></script>
-      <script src="../_static/doctools.js?v=9a2dae69"></script>
-      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
@@ -63,6 +63,10 @@
 <li class="toctree-l2"><a class="reference internal" href="tkinter.html">tkinter</a></li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="../help/modules.html">Please wait a moment while I gather a list of all available modules…</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Python_turtle/turtle.html">Help on module turtle:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Python_Pandas/pandas.html">Help on package pandas:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../help/lista_modulos_base.html">lista_modulos_base</a></li>
 </ul>
 
         </div>
@@ -96,19 +100,19 @@
 <span class="kn">import</span><span class="w"> </span><span class="nn">tkinter</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">tk</span>
 
 <span class="k">def</span><span class="w"> </span><span class="nf">accion_boton</span><span class="p">():</span>
-  <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;¡Botón presionado!&quot;</span><span class="p">)</span>
+  <span class="nb">print</span><span class="p">(</span><span class="s2">"¡Botón presionado!"</span><span class="p">)</span>
 
 <span class="n">root</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Tk</span><span class="p">()</span>
-<span class="n">root</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">&quot;Ejemplo de Botón&quot;</span><span class="p">)</span>
-<span class="n">root</span><span class="o">.</span><span class="n">geometry</span><span class="p">(</span><span class="s2">&quot;300x200&quot;</span><span class="p">)</span>
+<span class="n">root</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"Ejemplo de Botón"</span><span class="p">)</span>
+<span class="n">root</span><span class="o">.</span><span class="n">geometry</span><span class="p">(</span><span class="s2">"300x200"</span><span class="p">)</span>
 
 <span class="n">boton</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Button</span><span class="p">(</span>
    <span class="n">root</span><span class="p">,</span>
-   <span class="n">text</span><span class="o">=</span><span class="s2">&quot;Haz clic aquí&quot;</span><span class="p">,</span>
+   <span class="n">text</span><span class="o">=</span><span class="s2">"Haz clic aquí"</span><span class="p">,</span>
    <span class="n">command</span><span class="o">=</span><span class="n">accion_boton</span><span class="p">,</span>
-   <span class="n">bg</span><span class="o">=</span><span class="s2">&quot;lightblue&quot;</span><span class="p">,</span>
-   <span class="n">fg</span><span class="o">=</span><span class="s2">&quot;black&quot;</span><span class="p">,</span>
-   <span class="n">font</span><span class="o">=</span><span class="p">(</span><span class="s2">&quot;Arial&quot;</span><span class="p">,</span> <span class="mi">12</span><span class="p">)</span>
+   <span class="n">bg</span><span class="o">=</span><span class="s2">"lightblue"</span><span class="p">,</span>
+   <span class="n">fg</span><span class="o">=</span><span class="s2">"black"</span><span class="p">,</span>
+   <span class="n">font</span><span class="o">=</span><span class="p">(</span><span class="s2">"Arial"</span><span class="p">,</span> <span class="mi">12</span><span class="p">)</span>
 <span class="p">)</span>
 
 <span class="n">boton</span><span class="o">.</span><span class="n">pack</span><span class="p">(</span><span class="n">pady</span><span class="o">=</span><span class="mi">50</span><span class="p">)</span>
@@ -132,29 +136,29 @@
 <span class="k">def</span><span class="w"> </span><span class="nf">abrir_ventana_secundaria</span><span class="p">():</span>
   <span class="c1"># Crear una ventana secundaria independiente</span>
   <span class="n">ventana_secundaria</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Toplevel</span><span class="p">(</span><span class="n">ventana_principal</span><span class="p">)</span>
-  <span class="n">ventana_secundaria</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">&quot;Ventana secundaria&quot;</span><span class="p">)</span>
-  <span class="n">ventana_secundaria</span><span class="o">.</span><span class="n">geometry</span><span class="p">(</span><span class="s2">&quot;300x200&quot;</span><span class="p">)</span>
+  <span class="n">ventana_secundaria</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"Ventana secundaria"</span><span class="p">)</span>
+  <span class="n">ventana_secundaria</span><span class="o">.</span><span class="n">geometry</span><span class="p">(</span><span class="s2">"300x200"</span><span class="p">)</span>
 
   <span class="c1"># Etiqueta de ejemplo en la nueva ventana</span>
   <span class="n">etiqueta</span> <span class="o">=</span> <span class="n">ttk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span>
-      <span class="n">ventana_secundaria</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">&quot;¡Hola! Esta es una nueva ventana.&quot;</span>
+      <span class="n">ventana_secundaria</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"¡Hola! Esta es una nueva ventana."</span>
   <span class="p">)</span>
   <span class="n">etiqueta</span><span class="o">.</span><span class="n">pack</span><span class="p">(</span><span class="n">pady</span><span class="o">=</span><span class="mi">20</span><span class="p">)</span>
 
   <span class="c1"># Botón para cerrar esta ventana secundaria</span>
   <span class="n">boton_cerrar</span> <span class="o">=</span> <span class="n">ttk</span><span class="o">.</span><span class="n">Button</span><span class="p">(</span>
-      <span class="n">ventana_secundaria</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">&quot;Cerrar&quot;</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">ventana_secundaria</span><span class="o">.</span><span class="n">destroy</span>
+      <span class="n">ventana_secundaria</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"Cerrar"</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">ventana_secundaria</span><span class="o">.</span><span class="n">destroy</span>
   <span class="p">)</span>
   <span class="n">boton_cerrar</span><span class="o">.</span><span class="n">pack</span><span class="p">(</span><span class="n">pady</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
 
 <span class="c1"># Ventana principal</span>
 <span class="n">ventana_principal</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Tk</span><span class="p">()</span>
-<span class="n">ventana_principal</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">&quot;Ventana principal&quot;</span><span class="p">)</span>
-<span class="n">ventana_principal</span><span class="o">.</span><span class="n">geometry</span><span class="p">(</span><span class="s2">&quot;400x300&quot;</span><span class="p">)</span>
+<span class="n">ventana_principal</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"Ventana principal"</span><span class="p">)</span>
+<span class="n">ventana_principal</span><span class="o">.</span><span class="n">geometry</span><span class="p">(</span><span class="s2">"400x300"</span><span class="p">)</span>
 
 <span class="c1"># Botón en la ventana principal para abrir la otra ventana</span>
 <span class="n">boton_abrir</span> <span class="o">=</span> <span class="n">ttk</span><span class="o">.</span><span class="n">Button</span><span class="p">(</span>
- <span class="n">ventana_principal</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">&quot;Abrir nueva ventana&quot;</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">abrir_ventana_secundaria</span>
+ <span class="n">ventana_principal</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"Abrir nueva ventana"</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">abrir_ventana_secundaria</span>
 <span class="p">)</span>
 <span class="n">boton_abrir</span><span class="o">.</span><span class="n">pack</span><span class="p">(</span><span class="n">expand</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 
@@ -170,15 +174,15 @@
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">tkinter</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">tk</span>
 
 <span class="k">def</span><span class="w"> </span><span class="nf">accion_boton</span><span class="p">(</span><span class="n">texto</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Has presionado: </span><span class="si">{</span><span class="n">texto</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Has presionado: </span><span class="si">{</span><span class="n">texto</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
 <span class="c1"># Ventana principal</span>
 <span class="n">root</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Tk</span><span class="p">()</span>
-<span class="n">root</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">&quot;Varios botones con bucle&quot;</span><span class="p">)</span>
-<span class="n">root</span><span class="o">.</span><span class="n">geometry</span><span class="p">(</span><span class="s2">&quot;300x200&quot;</span><span class="p">)</span>
+<span class="n">root</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"Varios botones con bucle"</span><span class="p">)</span>
+<span class="n">root</span><span class="o">.</span><span class="n">geometry</span><span class="p">(</span><span class="s2">"300x200"</span><span class="p">)</span>
 
 <span class="c1"># Lista de textos para los botones</span>
-<span class="n">nombres</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;Botón 1&quot;</span><span class="p">,</span> <span class="s2">&quot;Botón 2&quot;</span><span class="p">,</span> <span class="s2">&quot;Botón 3&quot;</span><span class="p">,</span> <span class="s2">&quot;Botón 4&quot;</span><span class="p">]</span>
+<span class="n">nombres</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"Botón 1"</span><span class="p">,</span> <span class="s2">"Botón 2"</span><span class="p">,</span> <span class="s2">"Botón 3"</span><span class="p">,</span> <span class="s2">"Botón 4"</span><span class="p">]</span>
 
 <span class="c1"># Crear y colocar los botones con un bucle</span>
 <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">nombre</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">nombres</span><span class="p">):</span>

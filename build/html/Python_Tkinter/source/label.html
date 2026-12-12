@@ -15,8 +15,8 @@
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
       <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="../../_static/documentation_options.js?v=2709fde1"></script>
-      <script src="../../_static/doctools.js?v=9a2dae69"></script>
-      <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" /> 
@@ -54,6 +54,10 @@
 <li class="toctree-l1"><a class="reference internal" href="../../ejercicio_calculo_de_probabilidades.html">Cálculo de Probabilidades</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../help/index2.html">HELP</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../index2.html">Tkinter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../help/modules.html">Please wait a moment while I gather a list of all available modules…</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../Python_turtle/turtle.html">Help on module turtle:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../Python_Pandas/pandas.html">Help on package pandas:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../help/lista_modulos_base.html">lista_modulos_base</a></li>
 </ul>
 
         </div>
@@ -140,24 +144,24 @@ principal para mostrar la ventana de la GUI hasta que el usuario interactúe con
 
 <span class="c1">#  Create the main window</span>
 <span class="n">root</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Tk</span><span class="p">()</span>
-<span class="n">root</span><span class="o">.</span><span class="n">geometry</span><span class="p">(</span><span class="s2">&quot;400x250&quot;</span><span class="p">)</span>  <span class="c1"># Set window size</span>
-<span class="n">root</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">&quot;Welcome to My App&quot;</span><span class="p">)</span>  <span class="c1"># Set window title</span>
+<span class="n">root</span><span class="o">.</span><span class="n">geometry</span><span class="p">(</span><span class="s2">"400x250"</span><span class="p">)</span>  <span class="c1"># Set window size</span>
+<span class="n">root</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"Welcome to My App"</span><span class="p">)</span>  <span class="c1"># Set window title</span>
 
 <span class="c1"># Create a StringVar to associate with the label</span>
 <span class="n">text_var</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">StringVar</span><span class="p">()</span>
-<span class="n">text_var</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="s2">&quot;Hello, World!&quot;</span><span class="p">)</span>
+<span class="n">text_var</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="s2">"Hello, World!"</span><span class="p">)</span>
 
 <span class="c1"># Create the label widget with all options</span>
 <span class="n">label</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">root</span><span class="p">,</span>
               <span class="n">textvariable</span><span class="o">=</span><span class="n">text_var</span><span class="p">,</span>
               <span class="n">anchor</span><span class="o">=</span><span class="n">tk</span><span class="o">.</span><span class="n">CENTER</span><span class="p">,</span>
-              <span class="n">bg</span><span class="o">=</span><span class="s2">&quot;lightblue&quot;</span><span class="p">,</span>
+              <span class="n">bg</span><span class="o">=</span><span class="s2">"lightblue"</span><span class="p">,</span>
               <span class="n">height</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span>
               <span class="n">width</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span>
               <span class="n">bd</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span>
-              <span class="n">font</span><span class="o">=</span><span class="p">(</span><span class="s2">&quot;Arial&quot;</span><span class="p">,</span> <span class="mi">16</span><span class="p">,</span> <span class="s2">&quot;bold&quot;</span><span class="p">),</span>
-              <span class="n">cursor</span><span class="o">=</span><span class="s2">&quot;hand2&quot;</span><span class="p">,</span>
-              <span class="n">fg</span><span class="o">=</span><span class="s2">&quot;red&quot;</span><span class="p">,</span>
+              <span class="n">font</span><span class="o">=</span><span class="p">(</span><span class="s2">"Arial"</span><span class="p">,</span> <span class="mi">16</span><span class="p">,</span> <span class="s2">"bold"</span><span class="p">),</span>
+              <span class="n">cursor</span><span class="o">=</span><span class="s2">"hand2"</span><span class="p">,</span>
+              <span class="n">fg</span><span class="o">=</span><span class="s2">"red"</span><span class="p">,</span>
               <span class="n">padx</span><span class="o">=</span><span class="mi">15</span><span class="p">,</span>
               <span class="n">pady</span><span class="o">=</span><span class="mi">15</span><span class="p">,</span>
               <span class="n">justify</span><span class="o">=</span><span class="n">tk</span><span class="o">.</span><span class="n">CENTER</span><span class="p">,</span>

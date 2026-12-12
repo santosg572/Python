@@ -15,8 +15,8 @@
       <script src="../_static/jquery.js?v=5d32c60e"></script>
       <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="../_static/documentation_options.js?v=2709fde1"></script>
-      <script src="../_static/doctools.js?v=9a2dae69"></script>
-      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
@@ -56,6 +56,10 @@
 <li class="toctree-l1"><a class="reference internal" href="../ejercicio_calculo_de_probabilidades.html">Cálculo de Probabilidades</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../help/index2.html">HELP</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../Python_Tkinter/index2.html">Tkinter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../help/modules.html">Please wait a moment while I gather a list of all available modules…</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Python_turtle/turtle.html">Help on module turtle:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../Python_Pandas/pandas.html">Help on package pandas:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../help/lista_modulos_base.html">lista_modulos_base</a></li>
 </ul>
 
         </div>
@@ -107,11 +111,11 @@
 <p><strong>Ejemplo</strong></p>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
 
-<span class="n">elementos</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;A&#39;</span><span class="p">,</span> <span class="s1">&#39;B&#39;</span><span class="p">,</span> <span class="s1">&#39;C&#39;</span><span class="p">,</span> <span class="s1">&#39;D&#39;</span><span class="p">,</span> <span class="s1">&#39;E&#39;</span><span class="p">]</span>
+<span class="n">elementos</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'A'</span><span class="p">,</span> <span class="s1">'B'</span><span class="p">,</span> <span class="s1">'C'</span><span class="p">,</span> <span class="s1">'D'</span><span class="p">,</span> <span class="s1">'E'</span><span class="p">]</span>
 
 <span class="n">muestra_np</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">choice</span><span class="p">(</span><span class="n">elementos</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">replace</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="n">muestra_np</span><span class="p">)</span>  <span class="c1"># Ejemplo de salida: [&#39;C&#39;, &#39;E&#39;, &#39;C&#39;]</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">muestra_np</span><span class="p">)</span>  <span class="c1"># Ejemplo de salida: ['C', 'E', 'C']</span>
 </pre></div>
 </div>
 <p><strong>C02. Estadística Descriptiva</strong></p>
@@ -165,11 +169,11 @@
 
 <span class="c1"># 1. Probabilidad de obtener exactamente k = 6 éxitos (PMF)</span>
 <span class="n">prob_exacta</span> <span class="o">=</span> <span class="n">binom</span><span class="o">.</span><span class="n">pmf</span><span class="p">(</span><span class="n">k</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span> <span class="n">n</span><span class="o">=</span><span class="n">n</span><span class="p">,</span> <span class="n">p</span><span class="o">=</span><span class="n">p</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Probabilidad de exactamente 6 éxitos: </span><span class="si">{</span><span class="n">prob_exacta</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Probabilidad de exactamente 6 éxitos: </span><span class="si">{</span><span class="n">prob_exacta</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
 <span class="c1"># 2. Probabilidad de obtener 6 o menos éxitos (CDF)</span>
 <span class="n">prob_acumulada</span> <span class="o">=</span> <span class="n">binom</span><span class="o">.</span><span class="n">cdf</span><span class="p">(</span><span class="n">k</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span> <span class="n">n</span><span class="o">=</span><span class="n">n</span><span class="p">,</span> <span class="n">p</span><span class="o">=</span><span class="n">p</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Probabilidad de 6 o menos éxitos: </span><span class="si">{</span><span class="n">prob_acumulada</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Probabilidad de 6 o menos éxitos: </span><span class="si">{</span><span class="n">prob_acumulada</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 <p><strong>Ejemplo 2</strong></p>
@@ -178,8 +182,8 @@
 <span class="c1"># Simular 1000 experimentos donde se lanza una moneda 10 veces (n=10, p=0.5)</span>
 <span class="n">muestras</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">binomial</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">p</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">1000</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Primeras 10 muestras:&quot;</span><span class="p">,</span> <span class="n">muestras</span><span class="p">[:</span><span class="mi">10</span><span class="p">])</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Media de las muestras:&quot;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">muestras</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Primeras 10 muestras:"</span><span class="p">,</span> <span class="n">muestras</span><span class="p">[:</span><span class="mi">10</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Media de las muestras:"</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">muestras</span><span class="p">))</span>
 </pre></div>
 </div>
 <ul class="simple">
@@ -194,15 +198,15 @@
 <span class="c1"># 1. Probabilidad de que ocurran exactamente k = 5 eventos: P(X = 5)</span>
 <span class="n">k</span> <span class="o">=</span> <span class="mi">5</span>
 <span class="n">prob_exacta</span> <span class="o">=</span> <span class="n">poisson</span><span class="o">.</span><span class="n">pmf</span><span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="n">mu</span><span class="o">=</span><span class="n">lam</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Probabilidad exacta de </span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s1"> eventos: </span><span class="si">{</span><span class="n">prob_exacta</span><span class="si">:</span><span class="s1">.4f</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Probabilidad exacta de </span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s1"> eventos: </span><span class="si">{</span><span class="n">prob_exacta</span><span class="si">:</span><span class="s1">.4f</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 
 <span class="c1"># 2. Probabilidad de que ocurran 5 o menos eventos: P(X &lt;= 5)</span>
 <span class="n">prob_acumulada</span> <span class="o">=</span> <span class="n">poisson</span><span class="o">.</span><span class="n">cdf</span><span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="n">mu</span><span class="o">=</span><span class="n">lam</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Probabilidad acumulada (&lt;= </span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s1"> eventos): </span><span class="si">{</span><span class="n">prob_acumulada</span><span class="si">:</span><span class="s1">.4f</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Probabilidad acumulada (&lt;= </span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s1"> eventos): </span><span class="si">{</span><span class="n">prob_acumulada</span><span class="si">:</span><span class="s1">.4f</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 
 <span class="c1"># 3. Probabilidad de que ocurran más de 5 eventos: P(X &gt; 5)</span>
 <span class="n">prob_mayor</span> <span class="o">=</span> <span class="mi">1</span> <span class="o">-</span> <span class="n">poisson</span><span class="o">.</span><span class="n">cdf</span><span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="n">mu</span><span class="o">=</span><span class="n">lam</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Probabilidad mayor a </span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s1"> eventos: </span><span class="si">{</span><span class="n">prob_mayor</span><span class="si">:</span><span class="s1">.4f</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Probabilidad mayor a </span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s1"> eventos: </span><span class="si">{</span><span class="n">prob_mayor</span><span class="si">:</span><span class="s1">.4f</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 <p><strong>Ejemplo 2</strong></p>
@@ -210,11 +214,11 @@
 
 <span class="c1"># Generar 10 números aleatorios con una media λ = 3</span>
 <span class="n">muestras</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">poisson</span><span class="p">(</span><span class="n">lam</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Muestras generadas:&#39;</span><span class="p">,</span> <span class="n">muestras</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Muestras generadas:'</span><span class="p">,</span> <span class="n">muestras</span><span class="p">)</span>
 
 <span class="c1"># Generar una matriz de 2x3 con λ = 5</span>
 <span class="n">matriz</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">poisson</span><span class="p">(</span><span class="n">lam</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Matriz generada:</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">,</span> <span class="n">matriz</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Matriz generada:</span><span class="se">\n</span><span class="s1">'</span><span class="p">,</span> <span class="n">matriz</span><span class="p">)</span>
 </pre></div>
 </div>
 <ul class="simple">
@@ -227,13 +231,13 @@
 <span class="n">distribucion</span> <span class="o">=</span> <span class="n">norm</span><span class="p">(</span><span class="n">loc</span><span class="o">=</span><span class="n">mu</span><span class="p">,</span> <span class="n">scale</span><span class="o">=</span><span class="n">sigma</span><span class="p">)</span>
 
 <span class="c1"># 1. Función de densidad de probabilidad (PDF) en x = 11</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;PDF:&quot;</span><span class="p">,</span> <span class="n">distribucion</span><span class="o">.</span><span class="n">pdf</span><span class="p">(</span><span class="mi">11</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"PDF:"</span><span class="p">,</span> <span class="n">distribucion</span><span class="o">.</span><span class="n">pdf</span><span class="p">(</span><span class="mi">11</span><span class="p">))</span>
 
 <span class="c1"># 2. Función de distribución acumulada (CDF) hasta x = 12</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;CDF:&quot;</span><span class="p">,</span> <span class="n">distribucion</span><span class="o">.</span><span class="n">cdf</span><span class="p">(</span><span class="mi">12</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"CDF:"</span><span class="p">,</span> <span class="n">distribucion</span><span class="o">.</span><span class="n">cdf</span><span class="p">(</span><span class="mi">12</span><span class="p">))</span>
 
 <span class="c1"># 3. Generar 5 números aleatorios con esta distribución</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Aleatorios:&quot;</span><span class="p">,</span> <span class="n">distribucion</span><span class="o">.</span><span class="n">rvs</span><span class="p">(</span><span class="n">size</span><span class="o">=</span><span class="mi">5</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Aleatorios:"</span><span class="p">,</span> <span class="n">distribucion</span><span class="o">.</span><span class="n">rvs</span><span class="p">(</span><span class="n">size</span><span class="o">=</span><span class="mi">5</span><span class="p">))</span>
 </pre></div>
 </div>
 </section>

@@ -15,8 +15,8 @@
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
       <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="../../_static/documentation_options.js?v=2709fde1"></script>
-      <script src="../../_static/doctools.js?v=9a2dae69"></script>
-      <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" /> 
@@ -54,6 +54,10 @@
 <li class="toctree-l1"><a class="reference internal" href="../../ejercicio_calculo_de_probabilidades.html">Cálculo de Probabilidades</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../help/index2.html">HELP</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../Python_Tkinter/index2.html">Tkinter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../help/modules.html">Please wait a moment while I gather a list of all available modules…</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../Python_turtle/turtle.html">Help on module turtle:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../Python_Pandas/pandas.html">Help on package pandas:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../help/lista_modulos_base.html">lista_modulos_base</a></li>
 </ul>
 
         </div>
@@ -241,7 +245,7 @@
 </div>
 <p>Arrays are typically “homogeneous”, meaning that they contain elements of only one “data type”. The data type is recorded in the dtype attribute.</p>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">a</span><span class="o">.</span><span class="n">dtype</span>
-<span class="n">dtype</span><span class="p">(</span><span class="s1">&#39;int64&#39;</span><span class="p">)</span>  <span class="c1"># &quot;int&quot; for integer, &quot;64&quot; for 64-bit</span>
+<span class="n">dtype</span><span class="p">(</span><span class="s1">'int64'</span><span class="p">)</span>  <span class="c1"># "int" for integer, "64" for 64-bit</span>
 </pre></div>
 </div>
 <p>Read more about array attributes here and learn about array objects here.</p>
@@ -401,7 +405,7 @@
 </pre></div>
 </div>
 <p>With np.reshape, you can specify a few optional parameters:</p>
-<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">np</span><span class="o">.</span><span class="n">reshape</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">shape</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">6</span><span class="p">),</span> <span class="n">order</span><span class="o">=</span><span class="s1">&#39;C&#39;</span><span class="p">)</span>
+<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">np</span><span class="o">.</span><span class="n">reshape</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">shape</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">6</span><span class="p">),</span> <span class="n">order</span><span class="o">=</span><span class="s1">'C'</span><span class="p">)</span>
 <span class="n">array</span><span class="p">([[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">]])</span>
 </pre></div>
 </div>
@@ -1036,7 +1040,7 @@
 </pre></div>
 </div>
 <p>If you want to print your reversed array, you can run:</p>
-<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Reversed Array: &#39;</span><span class="p">,</span> <span class="n">reversed_arr</span><span class="p">)</span>
+<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">'Reversed Array: '</span><span class="p">,</span> <span class="n">reversed_arr</span><span class="p">)</span>
 <span class="n">Reversed</span> <span class="n">Array</span><span class="p">:</span>  <span class="p">[</span><span class="mi">8</span> <span class="mi">7</span> <span class="mi">6</span> <span class="mi">5</span> <span class="mi">4</span> <span class="mi">3</span> <span class="mi">2</span> <span class="mi">1</span><span class="p">]</span>
 </pre></div>
 </div>
@@ -1211,7 +1215,7 @@
 <p>For example, if you create this function:</p>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">double</span><span class="p">(</span><span class="n">a</span><span class="p">):</span>
 
-<span class="w">  </span><span class="sd">&#39;&#39;&#39;Return a * 2&#39;&#39;&#39;</span>
+<span class="w">  </span><span class="sd">'''Return a * 2'''</span>
 
   <span class="k">return</span> <span class="n">a</span> <span class="o">*</span> <span class="mi">2</span>
 </pre></div>
@@ -1230,7 +1234,7 @@
 <span class="n">Signature</span><span class="p">:</span> <span class="n">double</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
 <span class="n">Source</span><span class="p">:</span>
 <span class="k">def</span><span class="w"> </span><span class="nf">double</span><span class="p">(</span><span class="n">a</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&#39;&#39;&#39;Return a * 2&#39;&#39;&#39;</span>
+<span class="w">    </span><span class="sd">'''Return a * 2'''</span>
     <span class="k">return</span> <span class="n">a</span> <span class="o">*</span> <span class="mi">2</span>
 <span class="n">File</span><span class="p">:</span>      <span class="o">~/</span><span class="n">Desktop</span><span class="o">/&lt;</span><span class="n">ipython</span><span class="o">-</span><span class="nb">input</span><span class="o">-</span><span class="mi">23</span><span class="o">-</span><span class="n">b5adf20be596</span><span class="o">&gt;</span>
 <span class="n">Type</span><span class="p">:</span>      <span class="n">function</span>
@@ -1276,11 +1280,11 @@
 </pre></div>
 </div>
 <p>You can save it as “filename.npy” with:</p>
-<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">np</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s1">&#39;filename&#39;</span><span class="p">,</span> <span class="n">a</span><span class="p">)</span>
+<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">np</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s1">'filename'</span><span class="p">,</span> <span class="n">a</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>You can use np.load() to reconstruct your array.</p>
-<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">b</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="s1">&#39;filename.npy&#39;</span><span class="p">)</span>
+<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">b</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="s1">'filename.npy'</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>If you want to check your array, you can run:</p>
@@ -1294,11 +1298,11 @@
 </pre></div>
 </div>
 <p>You can easily save it as a .csv file with the name “new_file.csv” like this:</p>
-<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">np</span><span class="o">.</span><span class="n">savetxt</span><span class="p">(</span><span class="s1">&#39;new_file.csv&#39;</span><span class="p">,</span> <span class="n">csv_arr</span><span class="p">)</span>
+<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">np</span><span class="o">.</span><span class="n">savetxt</span><span class="p">(</span><span class="s1">'new_file.csv'</span><span class="p">,</span> <span class="n">csv_arr</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>You can quickly and easily load your saved text file using loadtxt():</p>
-<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">np</span><span class="o">.</span><span class="n">loadtxt</span><span class="p">(</span><span class="s1">&#39;new_file.csv&#39;</span><span class="p">)</span>
+<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">np</span><span class="o">.</span><span class="n">loadtxt</span><span class="p">(</span><span class="s1">'new_file.csv'</span><span class="p">)</span>
 <span class="n">array</span><span class="p">([</span><span class="mf">1.</span><span class="p">,</span> <span class="mf">2.</span><span class="p">,</span> <span class="mf">3.</span><span class="p">,</span> <span class="mf">4.</span><span class="p">,</span> <span class="mf">5.</span><span class="p">,</span> <span class="mf">6.</span><span class="p">,</span> <span class="mf">7.</span><span class="p">,</span> <span class="mf">8.</span><span class="p">])</span>
 </pre></div>
 </div>
@@ -1313,23 +1317,23 @@
 
 <span class="c1"># If all of your columns are the same type:</span>
 
-<span class="n">x</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s1">&#39;music.csv&#39;</span><span class="p">,</span> <span class="n">header</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">values</span>
+<span class="n">x</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s1">'music.csv'</span><span class="p">,</span> <span class="n">header</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">values</span>
 
 <span class="nb">print</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
-<span class="p">[[</span><span class="s1">&#39;Billie Holiday&#39;</span> <span class="s1">&#39;Jazz&#39;</span> <span class="mi">1300000</span> <span class="mi">27000000</span><span class="p">]</span>
- <span class="p">[</span><span class="s1">&#39;Jimmie Hendrix&#39;</span> <span class="s1">&#39;Rock&#39;</span> <span class="mi">2700000</span> <span class="mi">70000000</span><span class="p">]</span>
- <span class="p">[</span><span class="s1">&#39;Miles Davis&#39;</span> <span class="s1">&#39;Jazz&#39;</span> <span class="mi">1500000</span> <span class="mi">48000000</span><span class="p">]</span>
- <span class="p">[</span><span class="s1">&#39;SIA&#39;</span> <span class="s1">&#39;Pop&#39;</span> <span class="mi">2000000</span> <span class="mi">74000000</span><span class="p">]]</span>
+<span class="p">[[</span><span class="s1">'Billie Holiday'</span> <span class="s1">'Jazz'</span> <span class="mi">1300000</span> <span class="mi">27000000</span><span class="p">]</span>
+ <span class="p">[</span><span class="s1">'Jimmie Hendrix'</span> <span class="s1">'Rock'</span> <span class="mi">2700000</span> <span class="mi">70000000</span><span class="p">]</span>
+ <span class="p">[</span><span class="s1">'Miles Davis'</span> <span class="s1">'Jazz'</span> <span class="mi">1500000</span> <span class="mi">48000000</span><span class="p">]</span>
+ <span class="p">[</span><span class="s1">'SIA'</span> <span class="s1">'Pop'</span> <span class="mi">2000000</span> <span class="mi">74000000</span><span class="p">]]</span>
 
 <span class="c1"># You can also simply select the columns you need:</span>
 
-<span class="n">x</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s1">&#39;music.csv&#39;</span><span class="p">,</span> <span class="n">usecols</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;Artist&#39;</span><span class="p">,</span> <span class="s1">&#39;Plays&#39;</span><span class="p">])</span><span class="o">.</span><span class="n">values</span>
+<span class="n">x</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s1">'music.csv'</span><span class="p">,</span> <span class="n">usecols</span><span class="o">=</span><span class="p">[</span><span class="s1">'Artist'</span><span class="p">,</span> <span class="s1">'Plays'</span><span class="p">])</span><span class="o">.</span><span class="n">values</span>
 
 <span class="nb">print</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
-<span class="p">[[</span><span class="s1">&#39;Billie Holiday&#39;</span> <span class="mi">27000000</span><span class="p">]</span>
- <span class="p">[</span><span class="s1">&#39;Jimmie Hendrix&#39;</span> <span class="mi">70000000</span><span class="p">]</span>
- <span class="p">[</span><span class="s1">&#39;Miles Davis&#39;</span> <span class="mi">48000000</span><span class="p">]</span>
- <span class="p">[</span><span class="s1">&#39;SIA&#39;</span> <span class="mi">74000000</span><span class="p">]]</span>
+<span class="p">[[</span><span class="s1">'Billie Holiday'</span> <span class="mi">27000000</span><span class="p">]</span>
+ <span class="p">[</span><span class="s1">'Jimmie Hendrix'</span> <span class="mi">70000000</span><span class="p">]</span>
+ <span class="p">[</span><span class="s1">'Miles Davis'</span> <span class="mi">48000000</span><span class="p">]</span>
+ <span class="p">[</span><span class="s1">'SIA'</span> <span class="mi">74000000</span><span class="p">]]</span>
 </pre></div>
 </div>
 <p>../_images/np_pandas.png</p>
@@ -1356,16 +1360,16 @@
 </pre></div>
 </div>
 <p>You can easily save your dataframe with:</p>
-<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">df</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="s1">&#39;pd.csv&#39;</span><span class="p">)</span>
+<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">df</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="s1">'pd.csv'</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>And read your CSV with:</p>
-<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s1">&#39;pd.csv&#39;</span><span class="p">)</span>
+<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s1">'pd.csv'</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>../_images/np_readcsv.png</p>
 <p>You can also save your array with the NumPy savetxt method.</p>
-<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">np</span><span class="o">.</span><span class="n">savetxt</span><span class="p">(</span><span class="s1">&#39;np.csv&#39;</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">fmt</span><span class="o">=</span><span class="s1">&#39;</span><span class="si">%.2f</span><span class="s1">&#39;</span><span class="p">,</span> <span class="n">delimiter</span><span class="o">=</span><span class="s1">&#39;,&#39;</span><span class="p">,</span> <span class="n">header</span><span class="o">=</span><span class="s1">&#39;1,  2,  3,  4&#39;</span><span class="p">)</span>
+<div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">np</span><span class="o">.</span><span class="n">savetxt</span><span class="p">(</span><span class="s1">'np.csv'</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">fmt</span><span class="o">=</span><span class="s1">'</span><span class="si">%.2f</span><span class="s1">'</span><span class="p">,</span> <span class="n">delimiter</span><span class="o">=</span><span class="s1">','</span><span class="p">,</span> <span class="n">header</span><span class="o">=</span><span class="s1">'1,  2,  3,  4'</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>If you’re using the command line, you can read your saved CSV any time with a command such as:</p>
@@ -1390,7 +1394,7 @@
 <p>If you already have Matplotlib installed, you can import it with:</p>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
 
-<span class="c1"># If you&#39;re using Jupyter Notebook, you may also want to run the following</span>
+<span class="c1"># If you're using Jupyter Notebook, you may also want to run the following</span>
 <span class="c1"># line of code to display your code in the notebook:</span>
 
 <span class="o">%</span><span class="n">matplotlib</span> <span class="n">inline</span>
@@ -1409,16 +1413,16 @@
 
 <span class="n">y</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">20</span><span class="p">)</span>
 
-<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="s1">&#39;purple&#39;</span><span class="p">)</span> <span class="c1"># line</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="s1">'purple'</span><span class="p">)</span> <span class="c1"># line</span>
 
-<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="s1">&#39;o&#39;</span><span class="p">)</span>      <span class="c1"># dots</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="s1">'o'</span><span class="p">)</span>      <span class="c1"># dots</span>
 </pre></div>
 </div>
 <p>../_images/matplotlib2.png</p>
 <p>With Matplotlib, you have access to an enormous number of visualization options.</p>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span></span><span class="n">fig</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">()</span>
 
-<span class="n">ax</span> <span class="o">=</span> <span class="n">fig</span><span class="o">.</span><span class="n">add_subplot</span><span class="p">(</span><span class="n">projection</span><span class="o">=</span><span class="s1">&#39;3d&#39;</span><span class="p">)</span>
+<span class="n">ax</span> <span class="o">=</span> <span class="n">fig</span><span class="o">.</span><span class="n">add_subplot</span><span class="p">(</span><span class="n">projection</span><span class="o">=</span><span class="s1">'3d'</span><span class="p">)</span>
 
 <span class="n">X</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="o">-</span><span class="mi">5</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mf">0.15</span><span class="p">)</span>
 
@@ -1430,7 +1434,7 @@
 
 <span class="n">Z</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">R</span><span class="p">)</span>
 
-<span class="n">ax</span><span class="o">.</span><span class="n">plot_surface</span><span class="p">(</span><span class="n">X</span><span class="p">,</span> <span class="n">Y</span><span class="p">,</span> <span class="n">Z</span><span class="p">,</span> <span class="n">rstride</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">cstride</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">cmap</span><span class="o">=</span><span class="s1">&#39;viridis&#39;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">plot_surface</span><span class="p">(</span><span class="n">X</span><span class="p">,</span> <span class="n">Y</span><span class="p">,</span> <span class="n">Z</span><span class="p">,</span> <span class="n">rstride</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">cstride</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">cmap</span><span class="o">=</span><span class="s1">'viridis'</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>../_images/matplotlib3.png</p>

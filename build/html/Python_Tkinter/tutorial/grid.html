@@ -15,8 +15,8 @@
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
       <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="../../_static/documentation_options.js?v=2709fde1"></script>
-      <script src="../../_static/doctools.js?v=9a2dae69"></script>
-      <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" /> 
@@ -54,6 +54,10 @@
 <li class="toctree-l1"><a class="reference internal" href="../../ejercicio_calculo_de_probabilidades.html">Cálculo de Probabilidades</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../help/index2.html">HELP</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../index2.html">Tkinter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../help/modules.html">Please wait a moment while I gather a list of all available modules…</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../Python_turtle/turtle.html">Help on module turtle:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../Python_Pandas/pandas.html">Help on package pandas:</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../help/lista_modulos_base.html">lista_modulos_base</a></li>
 </ul>
 
         </div>
@@ -478,12 +482,12 @@ the configure method lets you change one or more grid options on a widget.</p>
 <span class="go">.!frame.!checkbutton</span>
 <span class="go">.!frame.!frame</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">namelbl</span><span class="o">.</span><span class="n">grid_info</span><span class="p">()</span>
-<span class="go">{&#39;in&#39;: &lt;tkinter.ttk.Frame object .!frame&gt;, &#39;column&#39;: 3, &#39;row&#39;: 0, &#39;columnspan&#39;: 2, &#39;rowspan&#39;: 1,</span>
-<span class="go">&#39;ipadx&#39;: 0, &#39;ipady&#39;: 0, &#39;padx&#39;: 5, &#39;pady&#39;: 0, &#39;sticky&#39;: &#39;nw&#39;}</span>
+<span class="go">{'in': &lt;tkinter.ttk.Frame object .!frame&gt;, 'column': 3, 'row': 0, 'columnspan': 2, 'rowspan': 1,</span>
+<span class="go">'ipadx': 0, 'ipady': 0, 'padx': 5, 'pady': 0, 'sticky': 'nw'}</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">namelbl</span><span class="o">.</span><span class="n">grid_configure</span><span class="p">(</span><span class="n">sticky</span><span class="o">=</span><span class="p">(</span><span class="n">E</span><span class="p">,</span><span class="n">W</span><span class="p">))</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">namelbl</span><span class="o">.</span><span class="n">grid_info</span><span class="p">()</span>
-<span class="go">{&#39;in&#39;: &lt;tkinter.ttk.Frame object .!frame&gt;, &#39;column&#39;: 3, &#39;row&#39;: 0, &#39;columnspan&#39;: 2, &#39;rowspan&#39;: 1,</span>
-<span class="go">&#39;ipadx&#39;: 0, &#39;ipady&#39;: 0, &#39;padx&#39;: 5, &#39;pady&#39;: 0, &#39;sticky&#39;: &#39;ew&#39;}</span>
+<span class="go">{'in': &lt;tkinter.ttk.Frame object .!frame&gt;, 'column': 3, 'row': 0, 'columnspan': 2, 'rowspan': 1,</span>
+<span class="go">'ipadx': 0, 'ipady': 0, 'padx': 5, 'pady': 0, 'sticky': 'ew'}</span>
 <span class="go">% grid slaves .c</span>
 <span class="go">.c.cancel .c.ok .c.three .c.two .c.one .c.name .c.namelbl .c.f</span>
 <span class="go">% grid slaves .c -row 3</span>
@@ -496,37 +500,37 @@ the configure method lets you change one or more grid options on a widget.</p>
 <span class="go">% grid info .c.namelbl</span>
 <span class="go">-in .c -column 3 -row 0 -columnspan 2 -rowspan 1 -ipadx 0 -ipady 0 -padx 5 -pady 0 -sticky ew</span>
 <span class="go">&gt;&gt; TkGrid.slaves(content, nil)</span>
-<span class="go">=&gt; [#&lt;Tk::Tile::TButton:0x380fa4 @path=&quot;.w00000.w00008&quot;&gt;,</span>
-<span class="go">#&lt;Tk::Tile::TButton:0x500d20 @path=&quot;.w00000.w00007&quot;&gt;,</span>
-<span class="go">#&lt;Tk::Tile::TCheckButton:0x50aac8 @path=&quot;.w00000.w00006&quot;&gt;,</span>
-<span class="go">#&lt;Tk::Tile::TCheckButton:0x524158 @path=&quot;.w00000.w00005&quot;&gt;,</span>
-<span class="go">#&lt;Tk::Tile::TCheckButton:0x54b4b0 @path=&quot;.w00000.w00004&quot;&gt;,</span>
-<span class="go">#&lt;Tk::Tile::TEntry:0x5d07a0 @path=&quot;.w00000.w00003&quot;&gt;,</span>
-<span class="go">#&lt;Tk::Tile::TLabel:0x5fa9b0 @path=&quot;.w00000.w00002&quot;&gt;,</span>
+<span class="go">=&gt; [#&lt;Tk::Tile::TButton:0x380fa4 @path=".w00000.w00008"&gt;,</span>
+<span class="go">#&lt;Tk::Tile::TButton:0x500d20 @path=".w00000.w00007"&gt;,</span>
+<span class="go">#&lt;Tk::Tile::TCheckButton:0x50aac8 @path=".w00000.w00006"&gt;,</span>
+<span class="go">#&lt;Tk::Tile::TCheckButton:0x524158 @path=".w00000.w00005"&gt;,</span>
+<span class="go">#&lt;Tk::Tile::TCheckButton:0x54b4b0 @path=".w00000.w00004"&gt;,</span>
+<span class="go">#&lt;Tk::Tile::TEntry:0x5d07a0 @path=".w00000.w00003"&gt;,</span>
+<span class="go">#&lt;Tk::Tile::TLabel:0x5fa9b0 @path=".w00000.w00002"&gt;,</span>
 <span class="go">#&lt;Tk::Tile::TFrame:0x5ff280 @visual=nil, @container=nil, @colormap=nil,</span>
-<span class="go">@path=&quot;.w00000.w00001&quot;, @db_class=Tk::Tile::TFrame, @classname=&quot;TFrame&quot;&gt;]</span>
+<span class="go">@path=".w00000.w00001", @db_class=Tk::Tile::TFrame, @classname="TFrame"&gt;]</span>
 <span class="go">&gt;&gt; TkGrid.slaves(content, :row =&gt; 3)</span>
-<span class="go">=&gt; [#&lt;Tk::Tile::TButton:0x380fa4 @path=&quot;.w00000.w00008&quot;&gt;,</span>
-<span class="go">#&lt;Tk::Tile::TButton:0x500d20 @path=&quot;.w00000.w00007&quot;&gt;,</span>
-<span class="go">#&lt;Tk::Tile::TCheckButton:0x50aac8 @path=&quot;.w00000.w00006&quot;&gt;,</span>
-<span class="go">#&lt;Tk::Tile::TCheckButton:0x524158 @path=&quot;.w00000.w00005&quot;&gt;,</span>
-<span class="go">#&lt;Tk::Tile::TCheckButton:0x54b4b0 @path=&quot;.w00000.w00004&quot;&gt;]</span>
+<span class="go">=&gt; [#&lt;Tk::Tile::TButton:0x380fa4 @path=".w00000.w00008"&gt;,</span>
+<span class="go">#&lt;Tk::Tile::TButton:0x500d20 @path=".w00000.w00007"&gt;,</span>
+<span class="go">#&lt;Tk::Tile::TCheckButton:0x50aac8 @path=".w00000.w00006"&gt;,</span>
+<span class="go">#&lt;Tk::Tile::TCheckButton:0x524158 @path=".w00000.w00005"&gt;,</span>
+<span class="go">#&lt;Tk::Tile::TCheckButton:0x54b4b0 @path=".w00000.w00004"&gt;]</span>
 <span class="go">&gt;&gt; TkGrid.slaves(content, :column =&gt; 0)</span>
-<span class="go">=&gt; [#&lt;Tk::Tile::TCheckButton:0x54b4b0 @path=&quot;.w00000.w00004&quot;&gt;,</span>
+<span class="go">=&gt; [#&lt;Tk::Tile::TCheckButton:0x54b4b0 @path=".w00000.w00004"&gt;,</span>
 <span class="go">#&lt;Tk::Tile::TFrame:0x5ff280 @visual=nil, @container=nil, @colormap=nil,</span>
-<span class="go">@path=&quot;.w00000.w00001&quot;, @db_class=Tk::Tile::TFrame, @classname=&quot;TFrame&quot;&gt;]</span>
+<span class="go">@path=".w00000.w00001", @db_class=Tk::Tile::TFrame, @classname="TFrame"&gt;]</span>
 <span class="go">&gt;&gt; TkGrid.info(namelbl)</span>
-<span class="go">=&gt; {&quot;ipadx&quot;=&gt;0, &quot;ipady&quot;=&gt;0, &quot;columnspan&quot;=&gt;2, &quot;row&quot;=&gt;0, &quot;column&quot;=&gt;3,</span>
-<span class="go">&quot;in&quot;=&gt;#&lt;Tk::Tile::TFrame:0x60ef78 @visual=nil, @container=nil, @colormap=nil,</span>
-<span class="go"> @path=&quot;.w00000&quot;, @db_class=Tk::Tile::TFrame, @classname=&quot;TFrame&quot;&gt;, &quot;rowspan&quot;=&gt;1,</span>
-<span class="go">&quot;sticky&quot;=&gt;&quot;nw&quot;, &quot;padx&quot;=&gt;5, &quot;pady&quot;=&gt;0}</span>
-<span class="go">&gt;&gt; TkGrid.configure(namelbl, :sticky =&gt; &#39;ew&#39;)</span>
-<span class="go">=&gt; &quot;&quot;</span>
+<span class="go">=&gt; {"ipadx"=&gt;0, "ipady"=&gt;0, "columnspan"=&gt;2, "row"=&gt;0, "column"=&gt;3,</span>
+<span class="go">"in"=&gt;#&lt;Tk::Tile::TFrame:0x60ef78 @visual=nil, @container=nil, @colormap=nil,</span>
+<span class="go"> @path=".w00000", @db_class=Tk::Tile::TFrame, @classname="TFrame"&gt;, "rowspan"=&gt;1,</span>
+<span class="go">"sticky"=&gt;"nw", "padx"=&gt;5, "pady"=&gt;0}</span>
+<span class="go">&gt;&gt; TkGrid.configure(namelbl, :sticky =&gt; 'ew')</span>
+<span class="go">=&gt; ""</span>
 <span class="go">&gt;&gt; TkGrid.info(namelbl)</span>
-<span class="go">=&gt; {&quot;ipadx&quot;=&gt;0, &quot;ipady&quot;=&gt;0, &quot;columnspan&quot;=&gt;2, &quot;row&quot;=&gt;0, &quot;column&quot;=&gt;3,</span>
-<span class="go">&quot;in&quot;=&gt;#&lt;Tk::Tile::TFrame:0x60ef78 @visual=nil, @container=nil, @colormap=nil,</span>
-<span class="go">@path=&quot;.w00000&quot;, @db_class=Tk::Tile::TFrame, @classname=&quot;TFrame&quot;&gt;, &quot;rowspan&quot;=&gt;1,</span>
-<span class="go">&quot;sticky&quot;=&gt;&quot;ew&quot;, &quot;padx&quot;=&gt;5, &quot;pady&quot;=&gt;0}</span>
+<span class="go">=&gt; {"ipadx"=&gt;0, "ipady"=&gt;0, "columnspan"=&gt;2, "row"=&gt;0, "column"=&gt;3,</span>
+<span class="go">"in"=&gt;#&lt;Tk::Tile::TFrame:0x60ef78 @visual=nil, @container=nil, @colormap=nil,</span>
+<span class="go">@path=".w00000", @db_class=Tk::Tile::TFrame, @classname="TFrame"&gt;, "rowspan"=&gt;1,</span>
+<span class="go">"sticky"=&gt;"ew", "padx"=&gt;5, "pady"=&gt;0}</span>
 <span class="go">Perl&gt; $content-&gt;g_grid_slaves</span>
 <span class="go">.f.b2 .f.b .f.c3 .f.c2 .f.c .f.e .f.l .f.f</span>
 <span class="go">Perl&gt; $content-&gt;g_grid_slaves(-row =&gt; 3)</span>
@@ -535,7 +539,7 @@ the configure method lets you change one or more grid options on a widget.</p>
 <span class="go">.f.c .f.f</span>
 <span class="go">Perl&gt; $namelbl-&gt;g_grid_info</span>
 <span class="go">-in .f -column 3 -row 0 -columnspan 2 -rowspan 1 -ipadx 0 -ipady 0 -padx 5 -pady 0 -sticky nw</span>
-<span class="go">Perl&gt; $namelbl-&gt;g_grid_configure(-sticky =&gt; &quot;ew&quot;)</span>
+<span class="go">Perl&gt; $namelbl-&gt;g_grid_configure(-sticky =&gt; "ew")</span>
 </pre></div>
 </div>
 <p>Perl&gt; $namelbl-&gt;g_grid_info
