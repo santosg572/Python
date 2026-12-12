@@ -1,0 +1,24 @@
+www
+===
+
+https://numpy.org/
+
+https://jupyterlab.readthedocs.io/en/latest/
+
+https://en.wikipedia.org/wiki/L-system
+
+pip install sphinx_rtd_theme
+
+https://little-book-of-r-for-multivariate-analysis.readthedocs.io/en/latest/src/multivariateanalysis.html
+
+.. code:: Python
+
+   #!/usr/bin/env python
+   # -*- coding: utf-8 -*-
+ 
+   import sys
+ 
+   print "Número de parámetros: ", len(sys.argv)
+   print "Lista de argumentos: ", sys.argv
+
+

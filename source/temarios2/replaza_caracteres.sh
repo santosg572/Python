@@ -7,4 +7,5 @@ sed -i '' 's/\. //g' "$file"
 
 sed -i '' 's/�//g' "$file"
 
+sed -i '' 's/\.\.//g' "$file"
 
